@@ -179,6 +179,7 @@ h3{font-size:15px}
 .fg input[type=checkbox]:checked{border-color:var(--amber);background:var(--amber)}
 .fg input[type=checkbox]:checked:after{content:"";width:8px;height:4px;border:2px solid var(--on-amber);border-top:0;border-right:0;transform:rotate(-45deg) translate(0,-1px)}
 .fg .more{background:none;border:0;color:var(--amber2);font:600 14px var(--sans);padding:6px 0 0;cursor:pointer}
+.fg .fnote{margin:8px 0 0;font-size:12.5px;line-height:1.45;color:var(--dim)}
 .fg .bfind{width:100%;background:var(--bg2);border:1px solid var(--line2);border-radius:var(--r-sm);padding:8px 10px;margin-bottom:6px;font-size:14.5px;outline:0}
 .fg .bfind:focus{border-color:var(--amber)}
 .toolbar{display:flex;align-items:center;gap:12px;margin-bottom:16px;flex-wrap:wrap}
