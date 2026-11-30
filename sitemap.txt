@@ -40,7 +40,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-acro-c-2-red-dot
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-acro-c-2-3-5-moa-dovetail-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-acro-p-1-low-profile-red-dot-pistol-sight/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-acro-p-2-3-5-moa-dovetail-mount-200691/
-https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-acro-p-2-9-moa-red-dot-reflex-sight-with-integrated-acro-interface-blac/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-acro-p-2-3-5-moa-red-dot-reflex-sight/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-acro-p-2-3-5-moa-red-dot-flat-dark-earth/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-acro-p-2-2-5-moa-limited-edition-dovetail-mount/
@@ -56,6 +55,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-compm4s-2moa-no-
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-compm4s-2moa-qrp2-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-compm5-2moa-lrp-mount-39mm-optical-height-co-witness/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-compm5-2moa-no-mount/
+https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-compm5s-reflex-optic/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-compm5s-2moa-lrp-mount-39mm-optical-height-co-witness/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-duty-rds-2-moa-39mm-tnp-mount-200759/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-duty-rds-red-dot-2-moa-w-mount/
@@ -73,6 +73,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-micro-h-2-2-moa-
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-micro-h-2-2moa-red-dot-with-39mm-spacer-and-lrp-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-micro-h-2-2-moa-no-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-micro-t-2-2-moa-w-lrp-mount/
+https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-micro-t-2-fde-cerakote-red-dot-reflex-sight-no-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-micro-t-2-fde-cerakote-2-moa-no-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-micro-t-2-red-dot-sight-w-low-mount-2-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-micro-t-2-2moa-red-dot-with-no-mount/
@@ -166,7 +167,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/c-h-precision-weapons-s-w
 https://zixutang1996-eng.github.io/the-optics-report/p/c-h-precision-weapons-v4-mil-leo-adapter-leupold-delta-point-pro-eotech-eflx-glo/
 https://zixutang1996-eng.github.io/the-optics-report/p/c-h-precision-weapons-v4-mil-leo-adapter-vortex-venom/
 https://zixutang1996-eng.github.io/the-optics-report/p/c-h-precision-weapons-v4-mil-leo-adapter-vortex-viper-fits-glock-mos/
-https://zixutang1996-eng.github.io/the-optics-report/p/cr2354-battery-for-vortex-sparc-i-red-dot-sight-1-battery/
 https://zixutang1996-eng.github.io/the-optics-report/p/eaw-gtm-adapter-10-aimpoint-acro-la20-bh8-mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/eaw-gtm-adapter-20-aimpoint-acro-la20-bh8-mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/eaw-gtm-adapter-20-aimpoint-micro-la20-bh6-mm/
@@ -174,7 +174,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/egw-s-w-1911-mount-burris
 https://zixutang1996-eng.github.io/the-optics-report/p/eotech-eflex-reflex-6-moa-blk/
 https://zixutang1996-eng.github.io/the-optics-report/p/eotech-eflx-mini-red-dot-3-moa-dot-tan-fde/
 https://zixutang1996-eng.github.io/the-optics-report/p/eotech-eflx-mini-reflex-red-dot-sight/
-https://zixutang1996-eng.github.io/the-optics-report/p/eotech-eflx-mini-reflex-sight-mrs-3-moa-dot-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/eotech-eflx-mini-reflex-sight-mrs-6-moa-dot-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/eotech-eflx-3-moa-mini-red-dot-sight-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/eotech-eflx-3-moa-mini-red-dot-sight-tan/
@@ -190,7 +189,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/general-starlight-company
 https://zixutang1996-eng.github.io/the-optics-report/p/german-sport-guns-gsg-red-dot-rdp-ii-mini-sight/
 https://zixutang1996-eng.github.io/the-optics-report/p/gg-g-accucam-qd-aimpointt-1-mount-with-lens-covers/
 https://zixutang1996-eng.github.io/the-optics-report/p/glock-43x-48-mos-v2-to-holosun-407k-507k/
-https://zixutang1996-eng.github.io/the-optics-report/p/gsg-german-sports-guns-red-dot-cr123a-battery-0-5moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-optics-spot-on-1x25-4-moa-red-dot-reticle-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-vantage-1x20-red-dot-sight-with-9-11mm-rail-black-12105/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-vantage-red-dot-sight-1x20mm-3-moa-dot-with-weaver-style-mount-matte/
@@ -205,6 +203,9 @@ https://zixutang1996-eng.github.io/the-optics-report/p/holosun-507-competition-m
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-507-promax-competition-optic-prs-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-507c-x2-series-solar-open-frame-2-moa-red-dot/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-507c-x3-open-reflex-multi-reticle-sight/
+https://zixutang1996-eng.github.io/the-optics-report/p/holosun-advanced-rifle-optic-gold-2-moa-dot-w-65-moa-circle-aro-core-mrs-gd/
+https://zixutang1996-eng.github.io/the-optics-report/p/holosun-advanced-rifle-optic-green-2-moa-dot-w-65-moa-circle-aro-core-mrs-gr/
+https://zixutang1996-eng.github.io/the-optics-report/p/holosun-advanced-rifle-optic-red-2-moa-dot-w-65-moa-circle-aro-core-mrs-rd/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-aems-211301-point-rouge/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-aems-green/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-aems-green-advanced-enclosed-micro-sight-2-moa-dot-65-moa-circle/
@@ -240,6 +241,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/holosun-he507c-gr-x2-pist
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-he507k-gr-x2-compact-open-reflex-optical-sight/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-he509t-gd-x2-enclosed-led-sight-gold-2-moa-dot-w-32-moa-circle-he509t-gd/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-he509t-gr-x2-enclosed-green-multi-reticle-sight/
+https://zixutang1996-eng.github.io/the-optics-report/p/holosun-he509t-gr-x2-enclosed-led-sight-green-2-moa-dot-w-32-moa-circle-he509t-g/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-he509t-rd-paralow-solar-powered-red-dot-sight-2-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-he509t-x2-enclosed-multi-reticle-optic/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-he510c-gr-open-reflex-sight-green-multi-reticle-fde/
@@ -319,6 +321,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/holosun-scrs-gr-mrs-solar
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-scrs-rd-mrs-solar-charging-red-multi-reticle-sight/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-scs-320-solar-charging-enclosed-green-reticle-sight-for-sig-sauer/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-scs-carry-k-series-footprint-solar-recharging-battery-32-moa-circle-2-mo/
+https://zixutang1996-eng.github.io/the-optics-report/p/holosun-scs-mos-solar-charging-micro-green-reticle-sight/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-scs-mp2-solar-charging-green-reticle-sight-for-smith-wesson/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-scs-p10-solar-charging-green-reticle-sight-for-cz-p-10/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-scs-pdp-solar-charging-green-reticle-sight-for-pdp-2-0/
@@ -359,7 +362,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/lyman-2-tang-sight-winche
 https://zixutang1996-eng.github.io/the-optics-report/p/lyman-2-tang-sight-winchester-94/
 https://zixutang1996-eng.github.io/the-optics-report/p/lyman-20-mjt-target-sight/
 https://zixutang1996-eng.github.io/the-optics-report/p/lyman-insert-set-for-17a-sights/
-https://zixutang1996-eng.github.io/the-optics-report/p/mauser-red-green-dot/
 https://zixutang1996-eng.github.io/the-optics-report/p/mazz-optics-1x46rd-red-dot-sight/
 https://zixutang1996-eng.github.io/the-optics-report/p/mcj-optics-kestrel-1x22mm-red-dot-sight-compact-reflex-optic/
 https://zixutang1996-eng.github.io/the-optics-report/p/mcj-optics-merlin-1x20mm-red-dot-sight-tube-red-dot-sight/
@@ -424,7 +426,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/rham-romeo-5-red-dot-sigh
 https://zixutang1996-eng.github.io/the-optics-report/p/riton-1-tactix-rrd-2-moa-red-dot-w-cantilever-mount-1trrd/
 https://zixutang1996-eng.github.io/the-optics-report/p/riton-3tprd-x3-tactix-prd-black-red-dot/
 https://zixutang1996-eng.github.io/the-optics-report/p/riton-optics-3-tactix-mprd-2-red-dot-sight-3-moa-red-dot/
-https://zixutang1996-eng.github.io/the-optics-report/p/riton-x3-tactix-micro-pistol-red-dot-3-moa-mprd/
 https://zixutang1996-eng.github.io/the-optics-report/p/riton-x3-tactix-mprd-red-dot/
 https://zixutang1996-eng.github.io/the-optics-report/p/riton-x3-tactix-prd-3-moa-red-dot-3tprd/
 https://zixutang1996-eng.github.io/the-optics-report/p/romeo-4t-red-dot-sight-ballistic-circle-dot-solar-0-5-moa-adj-side-battery-hex-b/
@@ -435,7 +436,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/scalarworks-sync-02-aimpo
 https://zixutang1996-eng.github.io/the-optics-report/p/scalarworks-sync-02-aimpoint-micro-compm5-mount-benelli-m2-m4-sbe/
 https://zixutang1996-eng.github.io/the-optics-report/p/scalarworks-sync-02-aimpoint-micro-compm5-mount-beretta-1301/
 https://zixutang1996-eng.github.io/the-optics-report/p/scalarworks-sync-02-rmr-beretta-1301/
-https://zixutang1996-eng.github.io/the-optics-report/p/scorpion-outdoors-red-dot-sight-3moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/scorpion-red-dot-sight-1x30-rgd30/
 https://zixutang1996-eng.github.io/the-optics-report/p/shield-sms2-mini-sight/
 https://zixutang1996-eng.github.io/the-optics-report/p/sig-sauer-optics-romeo-x-compact-reflex-sight-1x24mm-cicle-dot/
@@ -493,8 +493,10 @@ https://zixutang1996-eng.github.io/the-optics-report/p/sig-sauer-romeo9t-red-dot
 https://zixutang1996-eng.github.io/the-optics-report/p/sig-sauer-romeo9t-red-dot-sight-dual-reticle-fde/
 https://zixutang1996-eng.github.io/the-optics-report/p/sig-sauer-sor11000-romeo1-reflex-sight-1x30mm-3-moa-red-dot-1-0-moa-adj-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/simmons-pro-target-1x25-mm-red-dot/
+https://zixutang1996-eng.github.io/the-optics-report/p/simmons-pro-target-1x30mm-tube-red-dot-waterproof-black-spttd130/
 https://zixutang1996-eng.github.io/the-optics-report/p/sms2-shield-mini-sight-2-0-4moa-bulk-pack-free-shipping/
 https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-acro-p-1-interface-a-0055/
+https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-aimpoint-micro-to-acro-interface-a-0056/
 https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-aimpoint-t1-t2-mount-lower-1-3-41mm-1-65-sm-2007b/
 https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-aimpoint-t2-micro-mount-49mm-1-93-sm-2004/
 https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-red-dot-mount-aimpoint-t2-h57mm-2-25-picatinny/
@@ -513,7 +515,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-rmr-cc-red-dot-s
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-rmr-dual-illuminated-reflex-sight-9-0-moa-green-dot-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-rmr-hd-50-moa-adjustable-led-reticle-w-1-0-moa-red-dot/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-rmr-hd-adjustable-led-reflex-sight-1-0-55-moa-red-dot-black/
-https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-rmr-hd-adjustable-led-reflex-sight-55-moa-reticle-w-3-25-moa-red-dot-mo/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-rmr-hd-reflex-red-dot-sight-1-0-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-rmrcc-adjustable-led-reflex-sight-6-5-moa-red-dot-model-cc07-c-3100002/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-s-w-500-rmr-pistol-mount/
@@ -521,18 +522,10 @@ https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-sro-adjustable-l
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-sro-adjustable-led-reflex-sight-5-0-moa-red-dot-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-sro-adjustable-led-reflex-sight-1-0-moa-red-dot-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-sro-red-dot-sight-2-5-moa/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-1x30mm-red-dot-sight-5-moa-reticle-tg8030p/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-24x34mm-dual-color-open-red-dot-sight-red-green-5-moa-dot-black-tg8370b/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-2x42mm-red-dot-sight-2-5-moa-matte-black-tg8030b2/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-dual-color-red-dot-sight-30mm-5-moa-dot-black-tg8030db/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-dual-color-red-dot-sight-34mm-multi-reticle-red-green-tg8360b/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-red-dot-sight-30mm-5-moa-dot-matte-black-tg8030b/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-replacement-fiber-optic-light-pipes-5-5-long/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-replacement-fiber-optic-rod-5-5-x-019-green-orange-red-ruby-red-yellow-tg/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-tg8385b-tru-brite-dual-color-reflex-sight/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-tru-brite-dual-color-1x34mm-open-dot-sight-red-green-multi-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-truglo-red-dot-sight/
-https://zixutang1996-eng.github.io/the-optics-report/p/umarex-rds8-micro-led-dot-sight-8-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/umarex-rds8-red-dot-sight-2211365/
 https://zixutang1996-eng.github.io/the-optics-report/p/unity-tactical-fasttm-mro-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/unity-tactical-fast-trijicon-mro-mount-flat-dark-earth/
@@ -545,7 +538,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/utg-op3-micro-red-4-moa-s
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-shotgun-enclosed-micro-red-dot-3-moa-dot-reticle-mossy-oak-bottomla/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-ar-15-riser-mount-w-quick-release-for-razor-red-dot/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-2-moa-red-dot-gen-2/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-green-dot-2-moa-led-upgrade/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-green-dot-cf-gd2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-solar-2-moa-green-dot-sight/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-solar-red-dot-2-moa/
@@ -553,7 +545,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-2-moa
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-2-moa-solar-red-dot-tan/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-point-rouge/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-solar-red-dot-2-moa-tan/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-solar-red-dot-scope-2/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-red-dot/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-red-dot-2-moa-gunsmith-work/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-red-dot-2-moa-updated-for-2019-cf-rd2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-red-dot-tan-cf-rd2-t/
@@ -652,8 +644,9 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sparc-ii-red-dot/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sparc-solar-2-red-dot-sight/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sparc-solar-red-dot-2-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-strikefire-ii-red-dot/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-strikefire-ii-red-green-reticle-4-moa-red-dot/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-strikefire-ii-red-dot-4-moa-bright-red-dot/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-strikefire-ii-red-green-reticle-4-moa-red-dot/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-strikefire-ii-red-green-reticle-4-moa-red-dot-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-triumph-red-dot-2-moa-tri-rd2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-triumph-point-rouge/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-venom-bundle-red-dot-mounts-pack-bndl-ven1601-venmrd3/
@@ -668,7 +661,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-sg-enclosed-
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-sg-enclosed-red-dot-3-moa-mossy-oak-bottomland-vpr-sgmrd3-e-obl/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-sg-enclosed-red-dot-mossy-oak-bottomland/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-sg-enclosed-red-multi-recticle/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-sg-enclosed-red-multi-reticle-65-moa-circle-3-moa-dot-32-moa-circle/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-sg-enclosed-red-dot-multi-reticle-vpr-sgmrd3-mr-e/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-shotgun-enclosed-micro-red-dot-3-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-shotgun-enclosed-micro-green-dot-multi-reticle-2/
@@ -751,7 +743,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/primary-arms-glx-2x-prism
 https://zixutang1996-eng.github.io/the-optics-report/p/primary-arms-slx-1x-microprism-acss-cyclops-gen-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/primary-arms-slx-1x-microprism-scope-acss-cyclops-gen-2-green-illuminated-reticl/
 https://zixutang1996-eng.github.io/the-optics-report/p/primary-arms-slx-1x-microprism-scope-with-red-illuminated-acss-gemini-9mm-reticl/
-https://zixutang1996-eng.github.io/the-optics-report/p/primary-arms-slx-3x-microprism-riflescope-black-acss-raptor-5-56-308-red-yard-re/
 https://zixutang1996-eng.github.io/the-optics-report/p/primary-arms-slx-3x-microprism-with-red-illuminated-acss-raptor-5-56-308-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/primary-arms-slx-3x-microprism-with-red-illuminated-acss-raptor-7-62-300bo-retic/
 https://zixutang1996-eng.github.io/the-optics-report/p/primary-arms-slx-5x-microprismtm-scope-red-illuminated-acss-aurora-5-56-308-reti/
@@ -787,6 +778,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-acog-4x32-5-56-r
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-acog-4x32-army-rifle-combat-optic-red-chevron-reticle-ta51-mount-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-acog-4x32-m193-red-chevron-ballistic-reticle-ta51-mount-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-acog-4x32-m855-usmc-rco-reticle-ta51-mount-black/
+https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-acog-4x32-usmc-rco-riflescope-m16a4-model-ta31rco-a4cp/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-acog-4x32-usmc-rifle-combat-optic-red-chevron-reticle-ta51-mount-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-acog-4x32-usmc-rco-riflescope-for-m4-m4a1-rco-m4-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-acog-led-3-5x35-5-56-red-crosshair-ballistic-reticle-ta51-mount-black/
@@ -857,7 +849,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r5-1-6x24-dd2-qa
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r5-1-6x24mm-30mm-illuminated-dd2-qa-reticle-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r7-1-8x24-riflescope-with-moa-multi-x-illuminated-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r7-1-8x24-riflescope-with-mrad-german-4-illuminated-reticle/
-https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r7-1-8x24-sfp-riflescope-multi-x-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-scope-ar-1-8x24/
 https://zixutang1996-eng.github.io/the-optics-report/p/discoveryopt-ed-ar-1-6x24ir-ffp-30mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/eotech-vudu-1-10x28-ffp-sr4-moa-illuminated-34mm-tan/
@@ -872,7 +863,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/eotech-vudu-x-optics-1-6x
 https://zixutang1996-eng.github.io/the-optics-report/p/eotech-vudu-x-optics-1-6x24-sfp-dp1-reticle-moa-30mm-maintube-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-endurance-30-fd-1-6x24-riflescope-30mm-tube-l4a-fd-reticle-sfp-16401/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-frontier-30-fd-1-8x24-riflescope-30mm-tube-l4a-fd-reticle-sfp-18405/
-https://zixutang1996-eng.github.io/the-optics-report/p/hawke-optics-vantage-ir-1-4x20-turkey-dot-reticle-scope-mossy-oak-bottomland-142/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-vantage-30-wa-1-8x24-etched-illuminated-circle-dot-reticle-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-vantage-30-wa-fd-1-8x24-sfp-rifle-scope-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-vantage-hd-30-1-8x24-riflescope-30mm-tube-l4a-dot-reticle-sfp-14310/
@@ -988,6 +978,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/sig-sauer-tango6t-1-6x24m
 https://zixutang1996-eng.github.io/the-optics-report/p/sig-sauer-tango6t-dvo-1-6x24mm-ffp-lpvo-riflescope-w-alpha4-cantilever-mount-30m-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/sig-sauer-tango6t-s-vps-kit-1-6x24mm-sfp/
 https://zixutang1996-eng.github.io/the-optics-report/p/sig-sauer-tango6t-s-vps-kit-1-6x24mm-sfp-lpvo-riflescope-30mm-tube-fl-6-hellfire/
+https://zixutang1996-eng.github.io/the-optics-report/p/steiner-p4xi-1-4x24-sfp-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/steiner-p4xi-scope-1-4x24-p3tr-s5202/
 https://zixutang1996-eng.github.io/the-optics-report/p/steiner-rifle-scope-t6xi-1-6x24-kc-1-mil-30mm-ffp-s5103/
 https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-optik-z8i-1-8x24-sfp-riflescope-34mm-tube-4a-if-reticle-ring-mount-mod/
@@ -1016,7 +1007,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-vcog-1-6x24-5-56
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-vcog-1-6x24-5-56-55-grain-ballistic-reticle-segmented-circle/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-vcog-1-6x24-7-62-175-grain-ballistic-reticle-segmented-circle/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-vcog-1-6x24-ffp-led-riflescope-223-55-grain-red-horseshoe-dot-crosshair/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-tru-brite-30-series-tactical-rifle-scope-1-6x24-fully-coated-lens-30mm-tu/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-1-4x24-riflescope-illuminated-deadhold-2a-bdc-moa-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-1-4x24-illuminated-dead-hold-2a-bdc-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-1-4x24mm-30mm-illuminated-dead-hold-2a-bdc-moa-riflescope/
@@ -1070,7 +1060,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-strike-eagle-30mm-
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-strike-eagle-1-10x24mm-ffp-ebr-8-bdc-mrad-30mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-strike-eagle-1-8x24-with-ar-bdc3/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-venom-1-6x24-bundle-w-red-dot-sfp-ar-bdc3/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-venom-1-6x24-sfp-rifle-scope-with-sport-mount-bundle/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-venom-1-6x24-sfp-riflescope-w-ar-bdc3-reticle-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-venom-1-6x24-sport-cantilever-mount-bundle/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-venom-1-6x24mm-sfp-ensemble-monture-sport/
@@ -1167,13 +1156,10 @@ https://zixutang1996-eng.github.io/the-optics-report/p/athlon-heras-spr-6-24x56-
 https://zixutang1996-eng.github.io/the-optics-report/p/athlon-heras-spr-6-24x56-aprs9-ffp-ir-mil-30mm-side-focus-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/athlon-midas-btr-g2-4-5-27x50-30mm-ahmr-sfp-ir-moa-reticle-incl-sunshade/
 https://zixutang1996-eng.github.io/the-optics-report/p/athlon-midas-btr-g2-4-5-27x50-30mm-aprs4-sfp-ir-mil-reticle/
-https://zixutang1996-eng.github.io/the-optics-report/p/athlon-neos-3-9x40-bdc300-straight-wall-ir/
 https://zixutang1996-eng.github.io/the-optics-report/p/athlon-neos-hmr-3-9x40-bdc17-sfp-moa-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/athlon-neos-hmr-turret-3-9x40-center-x-sfp-moa-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/athlon-talos-1-5-5x32-cb100-irl-direct-dial-fixed-30mm-black/
-https://zixutang1996-eng.github.io/the-optics-report/p/athlon-talos-3-12x40-capped-side-focus-1-sfp-center-x/
 https://zixutang1996-eng.github.io/the-optics-report/p/athlon-talos-3-12x40-shotgun-bdc-250-ir/
-https://zixutang1996-eng.github.io/the-optics-report/p/athlon-talos-btr-gen2-4-14x44-aplr10-ffp-ir-moa-direct-dial-fixed-30mm-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/bsa-1-4-16x40-illuminated/
 https://zixutang1996-eng.github.io/the-optics-report/p/bsa-optix-4-5-18x44mm-hunting-scope-bdc-8-reticle-illuminated/
 https://zixutang1996-eng.github.io/the-optics-report/p/bsa-prevo-3-5-10x50mm-rifle-scope/
@@ -1195,7 +1181,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/burris-ar-332-3x32-mm-bal
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-ballistic-scope-2-5-10x42mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-droptine-3-9x40-sfp-riflescope-ballistic-plex/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-droptine-3-9x40mm-sfp-riflescope-1-tube-ballistic-plex-reticle/
-https://zixutang1996-eng.github.io/the-optics-report/p/burris-droptine-4-5-14x42-sfp-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-droptine-rimfire-3-9x40mm-ballistic-plex/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-eliminator-vi-4-20x52mm-x177-riflescope-200177/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-eliminator-6-4-20x52mm-rangefinding-riflescope/
@@ -1247,7 +1232,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/burris-fullfield-ii-3-9x4
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-fullfield-iv-2-5-10x42mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-fullfield-iv-2-5-10x42mm-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-fullfield-iv-4-16x50-ballistic-e3-illuminated/
-https://zixutang1996-eng.github.io/the-optics-report/p/burris-fullfield-iv-4-16x50mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-fullfield-iv-rifle-scope-2-5-10x42mm-illuminated-ballistic-e3/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-fullfield-iv-rifle-scope-3-12x42mm-ballistic-e3-200490/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-fullfield-iv-rifle-scope-4-16x50mm-illuminated-ballistic-e3-200492/
@@ -1290,7 +1274,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/burris-scout-riflescope-2
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-scout-riflescope-2-75x20mm-heavy-plex-200269/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-scout-riflescope-7x32mm-ballistic-plex-200261/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-signature-hd-12x50-binoculars-green-grey/
-https://zixutang1996-eng.github.io/the-optics-report/p/burris-signature-hd-3-15x44-sfp-riflescope-1-tube-plex-reticle-model-200532/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-signature-hd-3-15x44mm-1-plex-reticle-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-signature-hd-5-25-x-50-mm-scope-tall-knobs-fine-plex-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-signature-hd-5-25x50-ffp-riflescope/
@@ -1342,7 +1325,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtr-ps-3-3-18x50mm
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtr-ps-5-5-30x56-ffp-riflescope-black-34mm-tube-illuminated-scr-2-mil-ret/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtr-ps-riflescope-5-5-30x56mm-scr2-mill-201230/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r7-4-20x50-ffp-riflescope-30mm-tube-mrad-illuminated-hybrid-dot-tree-re/
-https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-3-9x40-banner-2-riflescope-illuminated-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r3-3-9x40-multi-x-r-series/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r3-3-9x40-doa-qbr-bdc-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r3-3-9x50mm-doa-qbr-exo-black-riflescope-r3-3950s11/
@@ -1364,13 +1346,13 @@ https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-elite-tactical-6
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-elite-tactical-hdmr-ii-rifle-scope-3-5-21x50mm-h59-reticle-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-engage-3-9x40-illuminated-multi-x-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-engage-3-9x50mm/
-https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-4-12x40-engage-riflescope-side-focus-deploy-moa-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-engage-riflescope-3-9x40-illuminated-ret/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-match-pro-3-18x50-riflescope-ffp-illuminated-g5-mrad-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-match-pro-ed-5-30x56mm-illuminee-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-match-pro-ed-3-18x50-riflescope-ffp-dm2-mrad-illuminated-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-match-pro-ed-5-30x56-mrad/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-match-pro-ed-5-30x56-riflescope-dm2-mrad-reticle/
+https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-match-pro-ed-5-30x56mm-mrad-illuminee/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-nitro-6-24x50mm-deploy-moa-reticle-sfp/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-prime-3-12x40mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-prime-3-12x40mm-multi-turret-v-plex/
@@ -1379,7 +1361,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-prime-6-18x50-ri
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-3-9x40-prime-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r3-3-9x40-mm-multi-x-rifle-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r3-3-9x40-riflescope-doa-quick-ballistic-reticle/
-https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r3-3-9x40-sfp-riflescope-doa-quick-ballistic-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r3-3-9x40-riflescope-with-doa-qb-reticle-extended-eye-relief/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r3-3-9x40-drop-zone-22lr-rimfire-r-series/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r3-3-9x50-riflescope-doa-quick-ballistic-reticle/
@@ -1407,6 +1388,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r7-4-20x50mm-30m
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r7-4-20x50mm-30mm-hybrid-dot-tree-moa-illuminated-reticle-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r7-4-20x50mm-mil-illuminee-r-series/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-re3940bs9-engage-3-9x40-illuminated/
+https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-scope-banner-2-3-9x40-quick-ballistic-reticle-sfp/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-scope-banner-3-9x50-multi-x/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-scope-elite-4500-2-5-10x40/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-engage-3-9x40mm/
@@ -1426,7 +1408,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-trophy-4-12x40-r
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-trophy-6-18x-50mm-multi-x-reticle-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-trophy-r5-3-9x40-mm-rifle-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-trophy-r5-3-9x50-mm-rifle-scope/
-https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-trophy-rifle-scope-3-9x50-multi-x-reticle-753950/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-trophy-xlt-2-6x32-matte-multi-x/
 https://zixutang1996-eng.github.io/the-optics-report/p/center-point-3-9x32mm-22-rimfire-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/copperhead-3-9x40-bdc/
@@ -1513,7 +1494,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/hawke-vantage-3-9x40-sfp-
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-vantage-30-wa-2-5-10x50-sfp-rifle-scope-moa-l4a-fd/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-vantage-30-wa-3-12x56-sfp-rifle-scope-moa-l4a-fd/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-vantage-30-wa-4-16x50-ffp-rifle-scope-mil-dot/
-https://zixutang1996-eng.github.io/the-optics-report/p/hawke-vantage-30-wa-ffp-4-16x50-half-mil-dot-ir-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-vantage-30-wa-ffp-6-24x50-half-mil-dot-ir-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-vantage-30-wa-ir-rifle-scope-3-9x42-30mm-sfp-223-308-9x-illum-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-vantage-34-ffp-5-25x56-sf-moa-pro-ii/
@@ -1544,7 +1524,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/hi-lux-hi-lux-3-4-malcolm
 https://zixutang1996-eng.github.io/the-optics-report/p/hi-lux-hi-lux-3-4-malcolm-telescopic-riflescope-extended-tube-9-long/
 https://zixutang1996-eng.github.io/the-optics-report/p/hi-lux-hi-lux-8x-malcolm-usmc-sniper-riflescope-with-mounts/
 https://zixutang1996-eng.github.io/the-optics-report/p/hi-lux-hi-lux-malcolm-20x-vintage-target-rifle-scope/
-https://zixutang1996-eng.github.io/the-optics-report/p/hi-lux-hilux-gen-ii-malcolm-6x18-rifle-scope-3-4-tube-w-mounts/
 https://zixutang1996-eng.github.io/the-optics-report/p/hi-lux-hilux-uni-dual-5-30x56mm-ballistic-turret-rifle-scope-green-mil-ranging-r/
 https://zixutang1996-eng.github.io/the-optics-report/p/hi-lux-m1200-6x-24x50-art-scope-with-red-illuminated-xlr-ranging-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/hi-lux-m40-3-9x40-mk2-rifle-scope-1in-accu-range-reticle-1-4-moa-ss-turrets-gree/
@@ -1696,6 +1675,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/leupold-smith-scope-xl/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-freedom-3-9x40-cds-tri-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-1-4-12x40mm-matte-lr-duplex/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-2-6-18x40mm-adj-obj-matte-lrv-duplex/
+https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-3hd-1-5-5x20mm-cds-zl-illuminated-firedot/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-3hd-1-5-5x20mm-cds-zl-illuminee/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-3hd-2-5-8x36-mm-duplex-1-in-rifle-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-3hd-2-5-8x36-sfp-riflescope-1-tube-cds-zl-duplex-reticle-model-180616/
@@ -1775,12 +1755,12 @@ https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-2-10x42mm-
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-2-10x42mm-matte-duplex/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-2-10x42mm-sfp-riflescope-30mm-tube-duplex-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-3-15x44-30mm-cds-zl2-firedot-duplex/
-https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-3-15x44-cds-zl2-side-focus-riflescope-wind-plex-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-3-15x44-duplex-30mm-cds-zl2/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-3-15x44-windplex-cds-zl2-30mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-3-15x44mm-cds-zl2-side-focus-sfp-riflescope-30mm-tube-htmr-reticl/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-3-15x44mm-cds-zl2-side-focus-sfp-riflescope-30mm-tube-illum-fired/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-3-15x44mm-cds-zl2-side-focus-sfp-riflescope-30mm-tube-wind-plex-r/
+https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-3-15x56-30-mm-cds-zl2-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-3-15x56-cds-zl2-side-focus-illum-firedot-duplex/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-3-15x56mm-cds-zl2-side-focus-sfp-riflescope-30mm-tube-illum-fired/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-4-20-x-52-mm-sfp-cds-zl2-ill-firedot-duplex-reticle/
@@ -1817,10 +1797,8 @@ https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-gen-2-4-20
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-gen-2-4-20x52mm-cds-zl2-side-focus-illuminated-sfp-firedot-duplex/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-gen-2-scope-3-15x44-cds-szl2-side-focus-duplex/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-5hd-scope-3-15x44mm-cds-szl2-side-focus-illuminated-firedot-duplex-18/
-https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-6hd-2-12x42-cds-zl2-illuminated-firedot-duplex-30mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-6hd-3-18x44-30mm-cds-zl2-side-focus-illum-tmoa-30mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-6hd-4-24-x-52-34mm-cds-zl2-illum-firedot-duplex/
-https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-6hd-gen-2-2-12x42-cds-szl2-illum-firedot-duplex-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-6hd-gen-2-3-18x50-cds-szl2-side-focus-illum-firedot-duplex/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-6hd-gen-2-2-12x42-sfp-riflescope-30mm-tube-illuminated-firedot-duplex/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-vx-6hd-gen-2-2-12x42mm-cds-zl2-illuminated-sfp-firedot-duplex-reticle/
@@ -1890,7 +1868,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/mazz-optics-3-9x40mm-illu
 https://zixutang1996-eng.github.io/the-optics-report/p/mazz-optics-3-9x40mm-wide-angle-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/mazz-optics-4x32mm-compact-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/mazz-optics-4x32mm-scope/
-https://zixutang1996-eng.github.io/the-optics-report/p/meopta-meopro-r5-2-10x42-sfp-z-plex/
 https://zixutang1996-eng.github.io/the-optics-report/p/meopta-meopro-r5-3-15x44-sfp-riflescope-z-plex-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/meopta-meostar-r-4-24x56-rd-moa-mr/
 https://zixutang1996-eng.github.io/the-optics-report/p/meopta-optika5-4-20x44-riflescope-z-plex-reticle/
@@ -1898,7 +1875,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/ncstar-4-16x50-ill-reticl
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-hd-3-15x44-sfp-dead-hold-bdc-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/night-force-nx6-5-30x56mm-f1-mil-c-ffp-illuminated-34mm-fieldset-exposed-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/night-force-nx6-5-30x56mm-f1-mil-xt-ffp-illuminated-34mm-fieldset-exposed-black/
-https://zixutang1996-eng.github.io/the-optics-report/p/night-force-nx6-6-36x56mm-f1-mil-xt-ffp-illuminated-34mm-fieldset-exposed-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/night-force-nx8-4-32x50mm-f1-mil-xt-ffp-illuminated-30mm-exposed-zerostop-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/nightforce-atacr-4-16x42mm-ffp-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/nightforce-atacr-4-20x50mm-ffp-riflescope/
@@ -1930,7 +1906,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/nightforce-nx8-4-32x50mm-
 https://zixutang1996-eng.github.io/the-optics-report/p/nightforce-nx8-4-32x50mm-ffp-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/nightforce-nx8-4-32x50mm-ffp-riflescope-30mm-tube-mil-xt-illuminated-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/nightforce-nx8-4-32x50mm-sfp-riflescope/
-https://zixutang1996-eng.github.io/the-optics-report/p/nightforce-nx8-4-32x50mmf2-moar-cfd2-zerostop-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/nightforce-nx8-riflescope-2-5-20x50mm-mil-xt-reticle-fde-c665/
 https://zixutang1996-eng.github.io/the-optics-report/p/nightforce-nx8-riflescope-4-32x50mm-mil-c-f1-reticle-blk-c625/
 https://zixutang1996-eng.github.io/the-optics-report/p/nightforce-nx8-riflescope-4-32x50mm-mil-xt-f1-reticle-fde-c667/
@@ -2062,7 +2037,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/riton-5c525lfi-x5-conquer
 https://zixutang1996-eng.github.io/the-optics-report/p/riton-optics-6-24x50-x1-conquer-ffp-mpsr-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/riton-optics-6-24x50-x1-conquer-riflescope-r3-reticle-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/riton-1c624as-x1-conquer-6-24x50-riflescope-sfp/
-https://zixutang1996-eng.github.io/the-optics-report/p/riton-optics-x3-primal-4-16x44-rifle-scope-3p416as/
 https://zixutang1996-eng.github.io/the-optics-report/p/riton-x1-conquer-6-24x50-2fp/
 https://zixutang1996-eng.github.io/the-optics-report/p/riton-x3-conquer-3-15x44-30mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/riton-x3-conquer-6-24x50/
@@ -2092,7 +2066,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/scorpion-marksman-rimfire
 https://zixutang1996-eng.github.io/the-optics-report/p/scorpion-optics-bch-copperhead-4-12x40-bdc/
 https://zixutang1996-eng.github.io/the-optics-report/p/scorpion-optics-copperhead-hunter-2-5-10x50-bdc-1/
 https://zixutang1996-eng.github.io/the-optics-report/p/scorpion-optics-copperhead-hunter-3-9x40-bdc-1/
-https://zixutang1996-eng.github.io/the-optics-report/p/scorpion-optics-marksman-hunter-3-9x40mm-scope-with-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/scorpion-optics-marksman-rimfire-2-7x32-compact-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/scorpion-optics-marksman-rimfire-3-9x32-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/scorpion-optics-target-master-performance-6-24x50mm-ir-ffp-30mm-scope/
@@ -2175,6 +2148,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/simmons-pro-target-air-3-
 https://zixutang1996-eng.github.io/the-optics-report/p/simmons-pro-target-air-3-9x40mm-riflescopes-truplex/
 https://zixutang1996-eng.github.io/the-optics-report/p/simmons-pro-target-air-4x32mm-riflescopes-truplex/
 https://zixutang1996-eng.github.io/the-optics-report/p/simmons-pro-target-air-fixed-4x32-riflescope-truplex-reticle/
+https://zixutang1996-eng.github.io/the-optics-report/p/simmons-pro-target-rimfire-scope-with-truplex-reticle-2-7x32-spta2732/
 https://zixutang1996-eng.github.io/the-optics-report/p/simmons-prohunter-3-9x50-mm-rifle-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/simmons-protarget-rimfire-3-9x32mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/steiner-epredator-8-3-24x50-sfp-riflescope-34mm-tube-e3-reticle-model-3004-9968-/
@@ -2223,6 +2197,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/steiner-predator-8-3-24x5
 https://zixutang1996-eng.github.io/the-optics-report/p/steiner-predator-8-4-32x56-scr/
 https://zixutang1996-eng.github.io/the-optics-report/p/steiner-predator-lite-3-12x44-bt-8779900204/
 https://zixutang1996-eng.github.io/the-optics-report/p/steiner-predator-lite-3-12x44-scope-4a-bt/
+https://zixutang1996-eng.github.io/the-optics-report/p/steiner-predator-lite-3-12x44mm-1-4a-reticle-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/steiner-rfle-scope-predator-4-4-16x44mm-illuminated-e3-ultra-short-s8777/
 https://zixutang1996-eng.github.io/the-optics-report/p/steiner-rifle-scope-epredator-8-3-24x50mm-ccw-bt-e3-s3004-epred/
 https://zixutang1996-eng.github.io/the-optics-report/p/steiner-predator-4-2-5-10x42mm-riflescope-s3i-reticle-sfp-s8770/
@@ -2249,7 +2224,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-cl-companion-8x
 https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-ds-gen-iii-4-24x50mm-p-l-4a-i-71004/
 https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-optik-ds-4-24x50-sfp-riflescope-40mm-tube-4a-i-reticle-ring-mount-mode/
 https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-optik-ds-5-25x52-sfp-riflescope-40mm-tube-4a-i-reticle-ring-mount-mode/
-https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-optik-x5i-3-5-18x50-1-4-moa-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-optik-z3-3-10x42-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-optik-z3-4-12x50-bt-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-optik-z3-4-12x50-riflescope/
@@ -2313,7 +2287,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-rifle-scope-z5i
 https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-rifle-scope-z5i-illuminated-3-5-18x50-bt-brw-i-70206/
 https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-rifle-scope-z8i-3-5-28x50-ii-4a-i-68729/
 https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-z3-3-10x42mm-l-brh-59016/
-https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-z3-3-10x42mm-riflescopes/
 https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-z3-3-10x42-l-plex-59011/
 https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-z3-4-12x50-bt-l-4w-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-z3-4-12x50-bt-l-plex-riflescope/
@@ -2425,11 +2398,9 @@ https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-tenmile-4-5-30x5
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-tenmile-5-50x56-sfp-extreme-long-range-riflescope-red-green-moa-crossha/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-tenmile-5-50x56-sfp-extreme-long-range-riflescope-red-green-mrad-centre/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-4x32mm-buckline-riflescope-w-rings-duplex/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-tg85394xb-3-9x40/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-buckline-bdc-scope-4x32-black/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-buckline-pro-rifle-scope-4-12x42/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-compact-rimfire-rifle-scope-4x32mm-duplex-reticle-with-rings-tg8504br/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-compact-shotgun-scope-4x32/
+https://zixutang1996-eng.github.io/the-optics-report/p/truglo-tg85394xb-3-9x40/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-tru-glo-buckline-3-9x32mm-scope-w-3-8-rimfire-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-tru-glo-buckline-bdc-3-9x40-rifle-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-trushot-rifle-scope-3-9x40/
@@ -2451,8 +2422,8 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-2-4-12x4
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-6-18x44-ao-dead-hold-bdc-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-1-5-5-5x32mm-scout-bdc-illuminee/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-2-7x32-riflescope-v-plex-reticle/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-2-7x32-sfp-illuminated-dead-hold-2a-bdc-moa-scope-1/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-2-7x32-v-plex-moa-reticle-1-tube/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-2-7x32-sfp-illuminated-dead-hold-2a-bdc-moa-scope-1/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-2-7x32mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-3-9x40-mm-illuminated-2a-bdc-moa-1-in-rifle-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-3-9x40-dead-hold-bdc/
@@ -2461,8 +2432,8 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-3-9x4
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-3-9x40-riflescope-dead-hold-bdc-moa-1-tube/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-3-9x40-straight-wall-bdc-moa-sfp-1/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-3-9x40-sfp-v-plex-moa-reticle/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-3-9x40-sfp-illuminated-dead-hold-2a-bdc-moa-scope-1/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-4-12x44-mm-illuminated-2a-bdc-moa-1-in-rifle-scope/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-4-12x44-dead-hold-bdc-moa-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-4-12x44-illuminated-dead-hold-2a-bdc-moa-reticle-1-tube/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-4-12x44-sfp-illuminated-dead-hold-2a-bdc-moa-scope-1/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-4-12x44-riflescope-illuminated-deadhold-2a-bdc-moa-reticle/
@@ -2470,7 +2441,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-4-12x
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-4-12x44-sfp-widerange-plex-moa-scope-1/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-6-18x50-mm-rifle-scope-illuminated-2a-bdc-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-6-18x50-mm-1-in-tube-rifle-scope-second-focal-plane-black/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-6-18x50-riflescope-widerange-plex-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-6-18x50-sfp-widerange-plex-moa-scope-30mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-scout-1-5-5x32mm-1-dead-hold-2a-bdc-moa-illuminated-reticle-/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-2-7x32-mm-rimfire-v-plex-1-in-rifle-scope/
@@ -2487,19 +2457,17 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-3-9x5
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-3-9x40-1-bdc/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-3-9x40-1-inch-rifle-scope-with-v-plex-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-3-9x40mm-dead-hold-bdc-scope-1/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-3-9x40-riflescope-1-inch-v-plex-1-inch-tube/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-3-9x40-v-plex/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-3-9x40-riflescope-1-inch-v-plex-1-inch-tube/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-3-9x50-straight-wall-bdc-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-scope-crossfire-ii-3-9x50-v-brite/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-3-9x40-riflescope-v-brite-moa-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-3-12x56-sfp-scope-v-brite-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-4-12x44-mm-dead-hold-bcd-1-in-rifle-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-4-12x44-1-bdc/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-4-12x44-riflescope-1-inch-bdc/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-4-12x44-riflescope-1-v-plex/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-4-12x44-riflescope-1-tube-dead-hold-bdc-moa-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-4-16x50-ao-dead-hold-bdc-riflescope/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-4-16x50-ao-riflescope-30mm-bdc-30mm-tube/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-4-16x44-ao-riflescope-30mm-tube-dead-hold-bdc-moa-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-4-16x50mm-ao/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-6-18x44-rifle-scope/
@@ -2522,7 +2490,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-ii-3-12x
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-2-7x32-rimfire-vplex/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-3-9x40-dead-hold-bdc-moa-reticle-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-3-9x40-illuminated-dead-hold-2a-bdc-moa-scope/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-4-12x44-dead-hold-bdc-moa-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-4-12x44-illuminated-2a-bdc-moa-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-6-18x50-illuminated-dead-hold-2a-bdc-moa-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamonback-2-7x35-rimfire-v-plex-dbk-rim/
@@ -2548,7 +2515,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-3-9x40
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-3-9x40mm-bdc/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-3-9x40mm-scope-with-dead-hold-bdc-reticle-dbk-01-bdc/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-3-9x40mm-scope-with-v-plex-reticle-dbk-m-01p/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-3-9x40-riflescope-bdc-moa-1-inch/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-3-9x40-riflescope-dead-hold-moa-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-3-9x40-riflescope-v-plex-moa-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-3-5-10x50-bdc/
@@ -2562,6 +2528,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-4-12x4
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-4-12x40-riflescope-bdc/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-4-12x40-with-dead-hold-bdc-moa-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-4-12x40mm/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-4-12x40mm-1-dead-hold-bdc-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-4-12x40mm-dead-hold-bdc-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-4-12x40mm-scope-with-dead-hold-bdc-reticle-dbk-04-bdc/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-4-12x40-sfp-scope-dead-hold-bdc-moa/
@@ -2580,7 +2547,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-3-5-10
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-1-75-5x32-bdc/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-3-5-10x50-bdc-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-3-9x40-mm-v-plex-rifle-scope/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-4-12x40mm-1-dead-hold-bdc-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-rimfr-scope-2-7x35/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-sfp-2-7x35-rimfire-v-plex/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-tactical-3-9x40-vmr-1-opp/
@@ -2589,6 +2555,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-tactic
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-tactical-4-16x44-ffp-ebr-2c-mrad/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-tactical-4-12x40-mm-1-in-rifle-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-tactical-4-16x44-mm-ffp-mrad-30-mm-rifle-scope/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-tactical-4-16x44-ffp-ebr-2c-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-tactical-4-16x44-ffp-ebr-2c-mrad-reticle-30mm-tube/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-tactical-4-16x44-ffp-ebr-2c-moa-reticle-30mm-tube/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-tactical-4-16x44mm/
@@ -2600,8 +2567,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-tactic
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-tactical-hd-riflescopes-4-16x44mm-ebr-2c-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-tactical-hd-riflescopes-4-16x44mm-ebr-2c-mrad/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-tactical-hd-riflescopes-6-24x50mm-ebr-2c-mrad/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-3-9x40-riflescope-v-plex-1-inch-tube/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-3-5-10x50-riflescope-dead-hold-bdc-moa-reticle-1inch-tube/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-golden-eagle-hd-15-60x52mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-golden-eagle-hd-15-60x52-sfp-scr-1-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-copperhead-3-9x40-sfp-riflescope-1-tube-dead-hold-bdc-moa-reticle-/
@@ -2610,6 +2575,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-copperhead-
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-diamondback-1-75-5x32-sfp-riflescope-1-tube-dead-hold-bdc-moa-reti/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-diamondback-2-7x35-sfp-rimfire-riflescope-1-tube-v-plex-moa-reticl/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-diamondback-3-9x40-sfp-riflescope-1-tube-v-plex-moa-reticle-model-/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-diamondback-3-5-10x50-sfp-riflescope-1-tube-dead-hold-bdc-moa-reti/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-diamondback-4-12x40-sfp-riflescope-1-tube-dead-hold-bdc-moa-reticl/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-golden-eagle-hd-15-60x52-sfp-riflescope-30mm-tube-scr-1-moa-reticl/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-razor-hd-amg-6-24x50-ffp-riflescope-30mm-tube-ebr-7b-moa-reticle-m/
@@ -2654,6 +2620,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-triumph-hd-
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-viper-hd-2-10x42-sfp-rifle-scope-dead-hold-bdc-illuminated-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-viper-hd-3-15x44-sfp-rifle-scope-dead-hold-bdc-illuminated-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-viper-hd-3-15x44-sfp-rifle-scope-vmr-3-illuminated-reticle-moa/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-viper-hd-3-15x44-sfp-rifle-scope-vmr-3-illuminated-reticle-mrad/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-viper-hd-5-25x50-ffp-rifle-scope-vmr-4-illuminated-reticle-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-viper-hd-5-25x50-ffp-rifle-scope-vmr-4c-illuminated-reticle-mrad/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-viper-hd-5-25x50-sfp-rifle-scope-vmr-3-illuminated-reticle-moa/
@@ -2701,6 +2668,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-scope-diamondback-
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-scope-diamondback-tactical-4-12x40-vmr-1-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-hd-2-10x42-sfp-dead-hold-bdc-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-scope-viper-hd-3-15x44-sfp-dead-hold-bdc-moa/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-scope-viper-hd-5-25x50-sfp-vmr-3-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-strike-eagle-3-18x44-ffp-ebr-7c-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-strike-eagle-3-18x44-ffp-ebr-7c-mrad-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-strike-eagle-3-18x44-ffp-ebr-7c-reticle/
@@ -2741,7 +2709,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-6-5-20x50-pa
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-6-5-20x50-pa-with-mil-dot-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-6-5-20x50mm-pa-scope-with-mil-dot-reticle-vpr-m-06md/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-6-5-20x50-pa-riflescope-30mm-tube-dead-hold-bdc-moa-reticle/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-6-520x50-pa-bdc/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-6-520x50-pa-mil-dot/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-6-5-20x50-pa-scope-dead-hold-bdc-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-hd-10x42-with-glasspak/
@@ -2756,7 +2723,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-hd-5-25x50-f
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-hd-5-25x50-ffp-riflescope-vmr-4-mrad/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-hd-5-25x50-sfp-vmr-3-moa-vpr-52503/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-hd-5-25x50-rifle-scope-30mm-tube-second-focal-plane-vmr-3-mrad-reti/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-hd-5-25x50mm-rifle-scope-sfp-vmr-3-mrad-illuminated-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-hd-5-25x50-ffp-riflescope-vmr-4-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-hd-5-25x50-sfp-vmr-3-moa-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-hd-5-25x50-ffp-vmr-4/
@@ -2809,8 +2775,8 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-weaver-oem-3-9x40m
 https://zixutang1996-eng.github.io/the-optics-report/p/xpr-scope-set-1-medium-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-5-30x50-rifle-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-3-12x44-riflescope-with-z-plex-reticle-20/
+https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-3-12x44-sfp-riflescope-z-plex/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-3-12x44mm-30mm-z-plex/
-https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-3-12x44mm-30mm-z-plex-20-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-3-12x44mm-zbr-1/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-3-12x56-sfp-riflescope-30mm-tube-reticle-60-model-522925-9960-/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-3-12x56mm-30mm-z-plex/
@@ -2819,17 +2785,20 @@ https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-3-12x56
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-3-12x56-illuminee/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-4-16x44-riflescope-with-illuminated-plex-reticle-60/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-4-16x44-riflescope-30mm-tube-z-plex-reticle-model-522931-9920-/
+https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-4-16x44-sfp-riflescope-reticle-60/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-4-16x44-sfp-riflescope-zmoai-t30-illuminated-64/
+https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-4-16x44-sfp-riflescope-30mm-tube-zmoai-t30-illuminated-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-4-16x44-with-illuminated-plex-reticle-60/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-4-16x44-z-plex-w-20/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-4-16x44mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-4-16x44mm-30mm-reticle-60-illuminated-riflescope/
-https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-4-16x44mm-30mm-plex-illum-reticle-60-ext-elevation-turret-rifl/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-4-16x44mm-illuminee/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-4-16x44mm-illuminee-tourelle-externe/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-4-16x44mm-zmoa-2/
+https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-4-16x50-sfp-riflescope-30mm-tube-64-zmoai-t30-illuminated-reti/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-4-16x50-illuminee/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-6-24x50-riflescope-with-illuminated-plex-reticle-60/
+https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-6-24x50-sfp-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-6-24x50-zmoa-ill-w-89/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-6-24x50mm-30mm-reticle-60-illuminated-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v4-6-24x50-illuminee/
@@ -2838,6 +2807,9 @@ https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v6-3-18x50
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v6-3-18x50-sfp-riflescope/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v6-3-18x50/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-v6-5-30x50/
+https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-lrp-s3-4-25x50-ffp-riflescope/
+https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-lrp-s3-6-36x56-ffp-riflescope-34mm-tube-zf-moai-reticle/
+https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-lrp-s3-6-36x56-ffp-riflescope-34mm-tube-zf-mri-reticle/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-lrp-s5-3-6-18x50-zf-moai-reticle-17-ffp-illuminated-34mm-locking-turrets-b/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-lrp-s5-5-25x56mm-rifle-scope-ffp-34mm-tube-illuminated-zf-moai/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-lrp-s5-5-25x56mm-zf-mri-demo/
@@ -2900,7 +2872,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/holosun-hm3xt-magnifier/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-hm3xt-titanium-3x-magnifier-w-qd-flip-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-optics-3x-magnifier-w-qd-flip-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-scs-carry-solar-charging-micro-green-reticle-sight/
-https://zixutang1996-eng.github.io/the-optics-report/p/holosun-scs-mos-solar-charging-micro-green-reticle-sight/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-scs-vp9-solar-charging-green-reticle-sight-for-h-k-vp9/
 https://zixutang1996-eng.github.io/the-optics-report/p/leapers-utg-3x-magnifier-with-flip-to-side-qd-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/primary-arms-3x-ler-red-dot-magnifier-gen-iv-w-flip-to-side-mount/
@@ -3013,6 +2984,9 @@ https://zixutang1996-eng.github.io/the-optics-report/p/guide-sensmart-tb420-clip
 https://zixutang1996-eng.github.io/the-optics-report/p/guide-sensmart-tb430-clip-on-thermal-imaging-attachment/
 https://zixutang1996-eng.github.io/the-optics-report/p/guide-sensmart-tb630l-clip-on-thermal-640x512-35mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/guide-sensmart-tb650-pro-lrf-2-0-thermal-clip-on-640x512-50mm-18mk-in-lens-laser/
+https://zixutang1996-eng.github.io/the-optics-report/p/guide-sensmart-te210ms-thermal-monocular-256x192-10mm-te210ms/
+https://zixutang1996-eng.github.io/the-optics-report/p/guide-sensmart-te210s-thermal-monocular-256x192-10mm-te210s/
+https://zixutang1996-eng.github.io/the-optics-report/p/guide-sensmart-te425s-thermal-monocular-400x300-25mm-te425s/
 https://zixutang1996-eng.github.io/the-optics-report/p/guide-sensmart-tu635-lrf-3-0-thermal-riflescope-3x-640x512-35mm-lrf/
 https://zixutang1996-eng.github.io/the-optics-report/p/hikmicro-alpex-a50t-day-night-w-ir-illuminator/
 https://zixutang1996-eng.github.io/the-optics-report/p/holosun-dps-th-digital-thermal-pistol-sight/
@@ -3059,6 +3033,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/thermtec-vidar-2-0-360-th
 https://zixutang1996-eng.github.io/the-optics-report/p/thermtec-vidar-2-0-650-thermal-sight-2600m-2-8x-magnification-640x512/
 https://zixutang1996-eng.github.io/the-optics-report/p/thermtec-vidar-2-0-660-thermal-sight-1000-3000m-1-8x-5-5x-magnification-384x288/
 https://zixutang1996-eng.github.io/the-optics-report/p/thermtec-wild-650-thermal-imaging-monocular-640-512-50hz/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-veil-400-thermal-monocular-tml-veil425/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-veil-400-thermal-monocular/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-veil-400-thermal-monocular-4-color-pallettes-photo-video-capture/
 https://zixutang1996-eng.github.io/the-optics-report/p/x-vision-night-vision-rangefinder/
@@ -3070,10 +3045,8 @@ https://zixutang1996-eng.github.io/the-optics-report/p/alaska-guide-creations-de
 https://zixutang1996-eng.github.io/the-optics-report/p/alaska-guide-creations-denali-gen-l-bino-pack-ranger-green/
 https://zixutang1996-eng.github.io/the-optics-report/p/alaska-guide-creations-kodiak-cub-max-gen-l-bino-pack-coyote-brown/
 https://zixutang1996-eng.github.io/the-optics-report/p/alaska-guide-creations-kodiak-cub-max-gen-l-bino-pack-foliage/
-https://zixutang1996-eng.github.io/the-optics-report/p/alaska-guide-creations-kodiak-cub-max-gen-l-bino-pack-ranger-green/
 https://zixutang1996-eng.github.io/the-optics-report/p/alaska-guide-creations-ravus-bino-pack-foliage/
 https://zixutang1996-eng.github.io/the-optics-report/p/alaska-guide-creations-ravus-bino-pack-gen-l-ranger-green/
-https://zixutang1996-eng.github.io/the-optics-report/p/alaska-guide-creations-ravus-flex-bino-pack-coyote-brown/
 https://zixutang1996-eng.github.io/the-optics-report/p/alpine-innovations-bino-bandit-mountain-camo-binoculars-not-included/
 https://zixutang1996-eng.github.io/the-optics-report/p/alpine-innovations-bino-bandit-stealth-shadow-binoculars-not-included/
 https://zixutang1996-eng.github.io/the-optics-report/p/apex-optics-summit-12x50-ed-binocular-bak4-prism/
@@ -3134,6 +3107,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/burris-signature-hd-binoc
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-signature-lrf-10x42-mm-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-signature-lrf-10x42-rangefinding-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-signature-select-6x24x44-ballistic-mil-dot-target-knobs-matte/
+https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-engage-x-10x42mm-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-10x42-legend-l-series-binoculars-realtre/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-7x50mm-marine-waterproof-binocular-with-rangefinder-and-compass/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-a-series-10x25-a1-binocular-plum-purple/
@@ -3169,7 +3143,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-binocular-engage
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-binocular-engage-10x50/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-engage-dx-10x42mm-binoculars-model-bendx1042/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-engage-dx-12x50mm-binoculars-model-bendx1250/
-https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-engage-x-10x42mm-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-10x42-engage-x-binocular-realtree-bone-collector/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-forge-8x42mm-binoculars-model-bf842t/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-fusion-x-10x42-mm-binoculars/
@@ -3178,6 +3151,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-h20-10x25-waterp
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-h20-x25-waterproof-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-h2o-10x25-mm-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-h2o-10x42-mm-binoculars/
+https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-h2o-8x25-mm-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-h2o-8x42-mm-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-h2o-binoculars-8x25mm-black-roof-prism/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-legend-8x42-roof-prism-binocular-black-fmc-bak4-ipx7-rubber-armor-box/
@@ -3212,7 +3186,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r5-8x42-mm-binoc
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r5-8x42-binoculars-ranger-green/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r5-8x42-binoculars-w-vault-lite-case-ranger-green/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r7-10x42mm-binoculars-ranger-green/
-https://zixutang1996-eng.github.io/the-optics-report/p/coghlan-s-7-function-kid-s-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/crossfire-hd-10x50-binocular/
 https://zixutang1996-eng.github.io/the-optics-report/p/expedition-10x42-ed-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/general-starlight-company-quadro-b50-multi-spectral-long-range-fusion-binoculars/
@@ -3427,12 +3400,11 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-binocular-viper-hd
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-10x42-mm-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-vortex-crossfire-hd-10x50-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-8x42-mm-binoculars/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-12x50-binoculars/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-binoculars-12x50/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-full-size-roof-prism-binocular-with-glasspak/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfirehd-12x50-binocular/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamond-back-classic-10x42mm-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamond-hd-10x32-binocular/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-10x42-binocular-special-price/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-10x32-mm-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-10x42-binocular-w-glasspak-case-harness/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-10x42-binoculars/
@@ -3442,16 +3414,16 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-10x
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-10x42-mm-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-10x50-mm-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-12x50-mm-binoculars/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-full-size-roof-prism-binocular-with-glasspak/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-15x56-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-15x56mm-jumelles/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-8x42-mm-binoculars/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-8x28-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-8x32-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-8x42-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-8x42mm-binocular/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-binoculars-10x32/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-8x28-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-8x32-binoculars-db-212/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-full-size-roof-prism-binocular-with-glasspak/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-fury-hd-5000-10x42-jumelles-et-telemetre/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-glasspak-binocular-case/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-glasspak-pro-binocular-case-large/
@@ -3464,6 +3436,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-copperhead-
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-binoculars-10x42/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-binocular-10x42-bottomland/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-crossfire-hd-10x50-binoculars-model-cf-4313/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-12x50-binoculars/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-binoculars-8x42/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-diamondback-10x42-binoculars-model-db-205/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-diamondback-binoculars-12x50/
@@ -3544,6 +3517,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/xs-24-7-express-hk-p2000-
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-hd-10x32-binocular/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-hd-15x56-t-binocular/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-hdx-10x42-binocular/
+https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-hdx-10x42-binoculars-524215-0000-000/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-sfl-10x30-binocular/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-sfl-10x40-binocular/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-sfl-10x40-waterproof-binoculars/
@@ -3557,8 +3531,8 @@ https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-terra-ed-pocket-8x2
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-victory-10x54-t-ht-binocular/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-victory-10x42-t-sf-binocular/
 https://zixutang1996-eng.github.io/the-optics-report/p/zero-tech-thrive-8x42-binoculars/
+https://zixutang1996-eng.github.io/the-optics-report/p/athlon-ares-15-45x65-uhd-straight-spotting-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/athlon-ares-g2-20-60x85-uhd-spotting-scope-45-degree/
-https://zixutang1996-eng.github.io/the-optics-report/p/athlon-ares-g2-20-60x85-uhd-spotting-scope-straight/
 https://zixutang1996-eng.github.io/the-optics-report/p/athlon-argos-20-60x85-spotter-straight/
 https://zixutang1996-eng.github.io/the-optics-report/p/athlon-cronus-g2-uhd-20-60x86-spotting-scope-45-degree/
 https://zixutang1996-eng.github.io/the-optics-report/p/athlon-cronus-g2-uhd-dual-focus-20-60x86-45-degree-spotting-scope/
@@ -3649,7 +3623,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-16-48
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-16-48x65-mm-straight-spotting-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-20-60x80-mm-angled-spotting-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-20-60x80-mm-straight-spotting-scope/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-crossfire-hd-20-60x80-straight-spotting-scope-model-cf-80s/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-20-60x80-angled-spotting-scope-dbk-80a1/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-20-60x85-angled-spotting-scope-ds-85a/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-20-60x85-mm-angled-spotting-scope/
@@ -3658,12 +3631,12 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-spo
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd-spotting-scopes-20-60x85-straight/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-diamondback-hd16-48-straight-spotting-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-crossfire-hd-16-48x65-straight-spotting-scope-cf-65s/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-razor-hd-11-33x50-straight-spotting-scope-model-rzr-50s1/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-crossfire-hd-20-60x80-angled-spotting-scope-model-cf-80a/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-viper-hd-11-33x50-angled-spotting-scope-model-vpr-50a/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-hd-spotting-scopes-20-60x85-straight/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-crossfire-hd-12-36x50-straight-spotting-scope-model-cf-50s/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-crossfire-hd-15-48x65-angled-spotting-scope/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-crossfire-hd-20-60x80-angled-spotting-scope/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-crossfire-hd-20-60x80-straight-spotting-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-razor-hd-spotting-scopes-22-48x65-angled/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-razor-hd-27-60x85-straight-spotting-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-hd-spotting-scope-11-33x50-angled/
@@ -3686,10 +3659,12 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-hd-16-45x65-
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-hd-20-60x85-angled-spotting-scope-v502/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-hd-spotting-scope-20-60x85mm-v503/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-hd-spotting-scopes-15-45x65-straight/
+https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-apia-65-20-50x65-spotting-scope-model-528073-9901-000/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-conquest-gavia-85-30-60x85mm-spotting-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/zero-tech-trace-20-60x80-ffp-spotting-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/zero-tech-zerotech-optic-trace-advanced-20-60x80-ffp-osr-reticle-spotting-scope/
 https://zixutang1996-eng.github.io/the-optics-report/p/zikitec-s-p-o-t-spotter-proffessional-optical-tray/
+https://zixutang1996-eng.github.io/the-optics-report/p/arken-targetlock-tl3000-laser-rangefinder-with-arken-rigid-precision-accessory-m/
 https://zixutang1996-eng.github.io/the-optics-report/p/athlon-talos-g2-laser-rangefinder-hunting/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-300351-signature-lrf-2000-greengray-rubber-armor-7x2400-yds-max-distance/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-rangefinder-signature-hd-lrf2000/
@@ -3705,8 +3680,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r3-1200-6x25-ran
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r3-1200-telemetre-laser-6x25mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-r5-2000-ab-telemetre-laser-6x25mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-rangefinder-prime-1300-6x24-black/
-https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-rangefinder-prime-1700-6x24-black/
-https://zixutang1996-eng.github.io/the-optics-report/p/telemetre-laser-bushnell-prime-1800-6x24mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/elevation-rangefinder-case-ambush-green/
 https://zixutang1996-eng.github.io/the-optics-report/p/garmin-xero-l60i-laser-rangefinder/
 https://zixutang1996-eng.github.io/the-optics-report/p/general-starlight-company-quick-acquisition-advanced-tactical-laser-rangefinder/
@@ -3742,6 +3715,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/simmons-prohunter-6x20mm-
 https://zixutang1996-eng.github.io/the-optics-report/p/steiner-epredator-lrf-10x42-binocular/
 https://zixutang1996-eng.github.io/the-optics-report/p/tangoinnos-fire4000-elite-ballistic-rangefinder-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/tangoinnos-fire4000-elite-ballistic-rangefinder-fde/
+https://zixutang1996-eng.github.io/the-optics-report/p/telemetre-laser-bushnell-prime-1800-6x24mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/telemetre-laser-simmons-pro-hunter-6x20mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/telemetre-nikon-laser-30/
 https://zixutang1996-eng.github.io/the-optics-report/p/telemetre-sig-sauer-kilo1000-lrf-5x20mm-noir/
@@ -3771,7 +3745,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/30mm-22-anschutz-steel-ri
 https://zixutang1996-eng.github.io/the-optics-report/p/30mm-ex-high-fixed-talley-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/30mm-high-fixed-talley-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/30mm-signature-zee-rings-weaver-style-bases-high-matte/
-https://zixutang1996-eng.github.io/the-optics-report/p/30mm-zee-rings-high-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/45-degree-offset-picatinny-weaver-rail-mount-angle-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/a-r-m-s-15-mount-spacer/
 https://zixutang1996-eng.github.io/the-optics-report/p/a-r-m-s-17dl-dual-throw-lever-mount-for-m900/
@@ -3793,6 +3766,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/aimpact-tp18-tactical-can
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-3x-magnifier-flipmount-twistmount-base-39mm-optical-height-co-witness/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-3x-magnifier-no-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-3x-c-3x-magnifier-no-mount/
+https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-3x-c-magnifier-without-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-6x-magnifier-no-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-acro-22mm-optical-height-qd-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-acro-30mm-optical-height-qd-mount/
@@ -3924,10 +3898,8 @@ https://zixutang1996-eng.github.io/the-optics-report/p/area-419-improved-scope-r
 https://zixutang1996-eng.github.io/the-optics-report/p/area-419-improved-scope-rail-for-cz455-30-moa-1913/
 https://zixutang1996-eng.github.io/the-optics-report/p/area-419-improved-scope-rail-for-cz457-15-moa-1913/
 https://zixutang1996-eng.github.io/the-optics-report/p/area-419-improved-scope-rail-for-tikka-1x-standard-action-15-moa-1913/
-https://zixutang1996-eng.github.io/the-optics-report/p/area-419-improved-scope-rail-for-tikka-t3-standard-action-20-moa-1913/
 https://zixutang1996-eng.github.io/the-optics-report/p/area-419-low-profile-red-dot-plate-for-area-419-tactical-mounts-deltapoint-pro/
 https://zixutang1996-eng.github.io/the-optics-report/p/area-419-match-scope-ring-fixed-level/
-https://zixutang1996-eng.github.io/the-optics-report/p/area-419-picatinny-adapter-for-arca-clamps/
 https://zixutang1996-eng.github.io/the-optics-report/p/area-419-send-it-gen2-electronic-level-adapter-for-area-419-rings-mounts/
 https://zixutang1996-eng.github.io/the-optics-report/p/area-419-tactical-one-piece-scope-mount-30mm-tube-1-26-height-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/area-419-tactical-one-piece-scope-mount-34mm-tube-1-26-32mm-height-0-moa-cant/
@@ -3985,7 +3957,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/arken-halo-scope-rings-34
 https://zixutang1996-eng.github.io/the-optics-report/p/arken-halo-scope-rings-34mm-1-45-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/arken-halo-titanium-30mm-1-26-scope-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/arken-halo-titanium-34mm-1-45-scope-rings/
-https://zixutang1996-eng.github.io/the-optics-report/p/arken-optics-halo-scope-rings-30mm-1-26-t6-aluminum/
 https://zixutang1996-eng.github.io/the-optics-report/p/arken-optics-halo-ti-titanium-scope-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/arken-optics-halo-ti-titanium-scope-rings-30mm-low/
 https://zixutang1996-eng.github.io/the-optics-report/p/arken-optics-halo-ti-titanium-scope-rings-30mm-medium/
@@ -4046,6 +4017,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/benelli-picatinny-rail-ki
 https://zixutang1996-eng.github.io/the-optics-report/p/benelli-r1-picatinny-scope-base-rail/
 https://zixutang1996-eng.github.io/the-optics-report/p/benelli-super-black-eagle-3-picatinny-rail-kit-80264/
 https://zixutang1996-eng.github.io/the-optics-report/p/beretta-1301-short-weaver-aluminum-rail/
+https://zixutang1996-eng.github.io/the-optics-report/p/beretta-1301-tactical-a300-patrol-aluminum-picatinny-rail-e01985/
 https://zixutang1996-eng.github.io/the-optics-report/p/beretta-weaver-scope-rail-for-a400-a300-al391-a303/
 https://zixutang1996-eng.github.io/the-optics-report/p/beretta-weaver-scope-rail-kit-for-1301-a400-plus/
 https://zixutang1996-eng.github.io/the-optics-report/p/berettaa-brx1-picatinny-scope-rings-1-low/
@@ -4146,11 +4118,10 @@ https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-1-medium-
 https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-2-pc-base-weaver-style-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-20-moa-long-action-scope-rings-high-matte-30-mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-20-moa-long-action-scope-rings-low-matte-30-mm/
-https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-2-picatinny-rail-20-moa/
+https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-picatinny-rail-20-moa-bubble-level-long-action/
 https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-20-moa-picatinny-rail-short-action/
 https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-20-moa-short-action-scope-rings-low-matte-30-mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-20-moa-short-action-scope-rings-medium-matte-30-mm/
-https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-20-moa-picatinny-rail-long-action/
 https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-30mm-low-scope-mount-system-burnt-bronze-cerakote/
 https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-30mm-medium-scope-mount-system-burnt-bronze-cerakote/
 https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-backcountry-cross-slot-scope-base-alum-1-pc/
@@ -4161,7 +4132,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-integrate
 https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-integrated-scope-mounts-blued-1-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-la-20-moa-picatinny-scope-base-matte-1-pc/
 https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-la-20-moa-picatinny-scope-base-with-bubble-level-matte-1-pc/
-https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-picatinny-rail-20-moa-bubble-level-long-action/
 https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-standard-400-1-integrated-scope-mount-system/
 https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-max-accessory-rail-matte-2-pcs/
 https://zixutang1996-eng.github.io/the-optics-report/p/browning-x-bolt-intermediate-500-1-integrated-scope-mount-system/
@@ -4205,7 +4175,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/burris-1in-zee-rings-high
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-2-piece-base-tu-700-remington-700-short-and-long-nickel/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-2-piece-base-tu-a-browning-a-bolt-short-and-long-nickel/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-2-piece-base-tu-sako-sako-medium-and-long-nickel/
-https://zixutang1996-eng.github.io/the-optics-report/p/burris-30mm-extra-high-signature-zee-rings-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-30mm-zee-rings-fits-weaver-syle-bases-med-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-30mm-zee-rings-high-matte-for-weaver-style-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-airgun-rimfire-22-rings-1-steel-medium/
@@ -4293,6 +4262,10 @@ https://zixutang1996-eng.github.io/the-optics-report/p/burris-vent-rib-speedbead
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtb-2-pc-base-win-70-super-short-sxr-matte-disc/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtb-m700-short-action-25-moa-picatinny-rail/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtr-1-pc-30mm-high/
+https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtr-signature-1-rings-1-1-2-high/
+https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtr-signature-1-rings-1-1-4-high/
+https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtr-signature-30mm-rings-1-high/
+https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtr-signature-30mm-rings-1-1-4-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtr-signature-rings-1-tube-1-0-high-420231/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtr-signature-rings-1-tube-1-25-high-420232/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtr-signature-rings-30mm-medium/
@@ -4316,10 +4289,10 @@ https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtr-xtreme-tactica
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtr-xtreme-tactical-scope-rings-low-1-420180/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtr-xtreme-tactical-scope-rings-medium-1-420181/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtr-xtreme-tactical-scope-rings-medium-30mm-420162/
+https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtreme-savage-short-long-flat-rear-2-pc-tac-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtr-xtreme-tactical-scope-ring-2-piece-30mm-matte-extra-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtreme-tactical-1-piece-25-moa-picatinny-rail-xtb-tikka/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtreme-tactical-1-piece-base-howa-1500-sa-black/
-https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtreme-tactical-1-low-2-piece-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtreme-tactical-1-pc-base-savage-sa-0-moa-piatinny/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtreme-tactical-1-piece-base-sav-round-rear-short/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtreme-tactical-1-piece-picatinny-rail-xtb-tikka-no-cant/
@@ -4340,9 +4313,11 @@ https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtreme-tactical-re
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtreme-tactical-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtr-signature-rings-34mm-diameter-1-height-customizable-cant/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtreme-tactical-scope-base-matte-2-pcs/
+https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtreme-tactical-steel-2-pc-multi-slot-bases-for-tikka/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtreme-tactical-steel-flat-base-for-tikka-0-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtreme-tactical-two-piece-base-xtb-700/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtreme-tactical-two-piece-bases-for-tikka-matte/
+https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtreme-tikka-25-moa-1pc-tactical-steel-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-xtreme-tikka-tactical-1-piece-base-0-moa-410668/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-1-zee-rings-high-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-zee-rings-1-tube-low-420083/
@@ -4411,7 +4386,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/cz-optics-ready-mount-cz-
 https://zixutang1996-eng.github.io/the-optics-report/p/cz-optics-ready-mount-cz-shadow-2-vortex-venom/
 https://zixutang1996-eng.github.io/the-optics-report/p/cz-p-10-optic-ready-red-dot-plate-vortex-venom-docter/
 https://zixutang1996-eng.github.io/the-optics-report/p/cz-p10-optic-ready-plate-vortex-razor/
-https://zixutang1996-eng.github.io/the-optics-report/p/cz-rings-1-high-2pc-cz455/
 https://zixutang1996-eng.github.io/the-optics-report/p/cz-scope-mount-30mm-fits-rimfire/
 https://zixutang1996-eng.github.io/the-optics-report/p/cz-shadow-2-optics-ready-mounting-plate-vortex-venom/
 https://zixutang1996-eng.github.io/the-optics-report/p/cz-shadow-2-red-dot-plate/
@@ -4471,23 +4445,14 @@ https://zixutang1996-eng.github.io/the-optics-report/p/eaw-tactical-rings-15mm-h
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-adapter-plate-for-sig-p320-romeo-to-vortex-venom/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-base-savage-93/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-browning-bar-blr-long-action-0-moa-rail/
-https://zixutang1996-eng.github.io/the-optics-report/p/egw-doctor-sight-mount-for-glock-or-1911/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-dpp-pro-red-dot-mount-for-vortex-spitfire-gen-ll-5x/
-https://zixutang1996-eng.github.io/the-optics-report/p/egw-egw-vortex-viper-venom-s-w-1911-fixed-sight-mount-fits-burris-fastfire-and-d/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-franchi-momentum-short-action-picatinny-rail-0-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-hd-browning-x-bolt-long-action-picatinny-rail-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-hd-browning-x-bolt-magnum-action-picatinny-rail-0-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-hd-browning-x-bolt-short-action-picatinny-rail-20-moa/
-https://zixutang1996-eng.github.io/the-optics-report/p/egw-hd-cz-457-picatinny-rail-mount-20-moa/
-https://zixutang1996-eng.github.io/the-optics-report/p/egw-hd-remington-700-721-725-long-action-picatinny-rail-20-moa-80102/
-https://zixutang1996-eng.github.io/the-optics-report/p/egw-hd-remington-700-bergara-premier-drilled-for-8-screws-long-action-picatinny-/
-https://zixutang1996-eng.github.io/the-optics-report/p/egw-hd-savage-edge-axis-axis-ii-picatinny-rail-20-moa-41802/
-https://zixutang1996-eng.github.io/the-optics-report/p/egw-hd-savage-round-back-ultralite-long-action-picatinny-rail-40-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-hd-scope-mount-tikka-t3x-tac-a1-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-hd-scope-mount-tikka-t3x-tac-a1-30-moa-black/
-https://zixutang1996-eng.github.io/the-optics-report/p/egw-hd-tikka-t3-picatinny-rail-20-moa-80502/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-hd-weatherby-mark-v-trr-6-lug-only-picatinny-scope-mount-20-moa/
-https://zixutang1996-eng.github.io/the-optics-report/p/egw-henry-golden-boy-h004-h006-h012-picatinny-rail-46300/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-henry-golden-boy-picatinny-rail-scope-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-henry-long-ranger-picatinny-rail-scope-mount-0-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-hunter-series-remington-700-long-action-picatinny-rail-mount-20-moa/
@@ -4497,7 +4462,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/egw-marlin-1894-tactical-
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-mossberg-500-590-835-930-935-late-after-97-shotgun-picatinny-rail-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-mossberg-patriot-la-picatinny-mount-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-mossberg-patriot-sa-mvp-picatinny-20-moa/
-https://zixutang1996-eng.github.io/the-optics-report/p/egw-picatinny-rail-fits-henry-h015-series-single-shot-rifles-matte-black-finish/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-red-dot-scope-mount-vortex-viper-venom-fits-burris-fastfire-and-docter-sight/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-red-dot-sight-mount-for-smith-wesson-m-p/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-rem-1100-1187-v3-picatinny-rail/
@@ -4506,13 +4470,9 @@ https://zixutang1996-eng.github.io/the-optics-report/p/egw-rem-870-picatinny-sco
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-ruger-10-22-picatinny-scope-mount-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-ruger-10-22-td-picatinny-mount-0-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-ruger-10-22-picatinny-mount-40-moa/
-https://zixutang1996-eng.github.io/the-optics-report/p/egw-ruger-10-22-scope-mount-picatinny-rail-0-moa/
-https://zixutang1996-eng.github.io/the-optics-report/p/egw-ruger-10-22-picatinny-rail-20-moa/
-https://zixutang1996-eng.github.io/the-optics-report/p/egw-ruger-10-22-picatinny-rail-30-moa-46103/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-ruger-american-long-action-20-moa-tactical-scope-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-ruger-revolver-rde-dot-mount-vortex-viper-venom/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-savage-210-picatinny-rail-scope-mount-0-moa/
-https://zixutang1996-eng.github.io/the-optics-report/p/egw-savage-a17-a22-magnum-picatinny-rail-20-moa-41982/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-savage-edge-axis-picatinny-rail-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-savage-flat-back-sa-picatinny-rail-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-savage-mark-iii-1-3-8-ejection-port-picatinny-20-moa/
@@ -4520,7 +4480,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/egw-savage-round-back-lon
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-savage-round-back-short-action-picatinny-rail-2-pc/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-sig-sauer-p220-229-320-vortex-viper-venom-sight-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-silver-tikka-t3-picatinny-rail-scope-mount-0-moa/
-https://zixutang1996-eng.github.io/the-optics-report/p/egw-standard-scope-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-tikka-t3-picatinny-mount-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-tikka-t3-picatinny-mount-20-moa-silver/
 https://zixutang1996-eng.github.io/the-optics-report/p/egw-tikka-t3-picatinny-rail-scope-mount-0-moa/
@@ -4579,7 +4538,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/geissele-super-precision-
 https://zixutang1996-eng.github.io/the-optics-report/p/general-starlight-company-gr8-helmet-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/german-sport-guns-gsg-1911-bridge-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/german-sport-guns-gsg-mp-40-base-mount/
-https://zixutang1996-eng.github.io/the-optics-report/p/german-sport-guns-gsg-set-of-sights-for-picatinny-rail-front-and-back-sights/
 https://zixutang1996-eng.github.io/the-optics-report/p/german-sport-guns-gsg-stg44-22-caliber-scope-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/gg-g-accucam-quick-detach-acog-mounting-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/gg-g-aimpoint-standard-30mm-scope-ring/
@@ -4599,6 +4557,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/grovtec-keymod-7-slot-3-p
 https://zixutang1996-eng.github.io/the-optics-report/p/grovtec-m-lok-15-slot-6-aluminum-picatinny-rail/
 https://zixutang1996-eng.github.io/the-optics-report/p/grovtec-m-lok-picatinny-rail-3-8-9-slot/
 https://zixutang1996-eng.github.io/the-optics-report/p/gsg-stg-44-scope-mount-matte-black-ger4440109/
+https://zixutang1996-eng.github.io/the-optics-report/p/guide-sensmart-helmet-mount-for-te-series/
 https://zixutang1996-eng.github.io/the-optics-report/p/guide-sensmart-qd-mount-for-tb650-2-0/
 https://zixutang1996-eng.github.io/the-optics-report/p/h-k-sfp9l-or-optic-plate-vortex-venom-viper-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/halo-ti-scope-rings-34mm-1-26/
@@ -4607,20 +4566,16 @@ https://zixutang1996-eng.github.io/the-optics-report/p/hawke-ar-tactical-1-canti
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-hm6148-30mm-1-piece-ring-mount-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-match-mount-rings-2pc-9-11mm-1-low-double-screw/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-match-mount-weaver-style-1-low/
-https://zixutang1996-eng.github.io/the-optics-report/p/hawke-match-mount-weaver-style-30mm-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-match-ring-mounts-2-piece-9-11-mm-3-8-dovetail-1-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-match-ring-mounts-2-piece-9-11-mm-3-8-dovetail-1-low/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-match-ring-mounts-2-piece-9-11-mm-3-8-dovetail-1-medium/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-match-ring-mounts-2-piece-weaver-1-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-match-ring-mounts-2-piece-weaver-1-low/
-https://zixutang1996-eng.github.io/the-optics-report/p/hawke-match-ring-mounts-2-piece-weaver-1-medium/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-match-ring-mounts-9-11mm-rail-high-1-2-piece/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-match-ring-mounts-9-11mm-rail-medium-1-2-piece/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-optics-1-extension-rings-30mm-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-optics-9-11mm-1-high-match-ring-mounts/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-optics-adapter-base-1-piece-3-8-rifle-to-weaver-extension/
-https://zixutang1996-eng.github.io/the-optics-report/p/hawke-optics-match-mount-1-2-piece-weaver-high/
-https://zixutang1996-eng.github.io/the-optics-report/p/hawke-optics-match-mount-1-2-piece-weaver-medium/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-optics-match-mount-30mm-2-piece-weaver-medium/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-optics-match-ring-mounts-weaver-1-low-double-screw/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-optics-match-rings-30mm-high-aluminum/
@@ -4641,7 +4596,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/hawke-tactical-ar-cantile
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-tactical-match-ring-30mm-high-9-11mm-triple-screw/
 https://zixutang1996-eng.github.io/the-optics-report/p/hawke-window-mount-for-spotting-scopes-64106/
 https://zixutang1996-eng.github.io/the-optics-report/p/hd-howa-1500-wby-vanguard-long-action-picatinny-rail-mount-20-moa/
-https://zixutang1996-eng.github.io/the-optics-report/p/henning-scope-mount-for-sig-sauer-romeo1-for-cz-sp01-and-shadow-2-h174-cz/
 https://zixutang1996-eng.github.io/the-optics-report/p/henry-big-boy-2nd-gen-1-piece-weaver-style-scope-base-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/henry-big-boy-brass-1st-gen-cantilever-scope-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/henry-big-boy-cantilever-scope-mount-model-bb-csm/
@@ -4697,8 +4651,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/kodiak-defence-sks-101-ad
 https://zixutang1996-eng.github.io/the-optics-report/p/kodiak-defence-sks-101-rail-avance/
 https://zixutang1996-eng.github.io/the-optics-report/p/konus-1-med-rings-all-steel/
 https://zixutang1996-eng.github.io/the-optics-report/p/konus-30mm-high-rings-all-steel/
-https://zixutang1996-eng.github.io/the-optics-report/p/konus-30mm-low-rings-all-steel/
-https://zixutang1996-eng.github.io/the-optics-report/p/konus-30mm-med-rings-all-steel/
 https://zixutang1996-eng.github.io/the-optics-report/p/kwik-site-see-thru-1-weaver-syle-kwik-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/lansky-sharpeners-lansky-universal-sharpening-system-mount-lm009/
 https://zixutang1996-eng.github.io/the-optics-report/p/leapers-medium-profile-full-length-integral-mount/
@@ -4706,7 +4658,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/leapers-space-age-low-pro
 https://zixutang1996-eng.github.io/the-optics-report/p/leapers-utg-3-9-ita-red-green-with-2-qd-mounts/
 https://zixutang1996-eng.github.io/the-optics-report/p/leofoto-fdm-05-foldable-tac-table-integrated-arca-rail-1-4-and-3-8-mounting/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-114957-sav-10-110-1-med-set/
-https://zixutang1996-eng.github.io/the-optics-report/p/leupold-qrw-savage-110-l-a-axis-1-pc-8-40-aluminum-cross-slot-weaver-style/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-650-scope-rings-low-ext-matte-1-in/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-900-scope-rings-high-silver-30-mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-1-medium-rifleman-rings/
@@ -4734,7 +4685,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-1-pc-base-cva-cascade-la-20-moa-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-1-pc-base-kimber-8400-magnum-20-moa-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-1-pc-base-kimber-8400-wsm-20-moa-matte-black/
-https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-1-pc-base-remington-700-6-48-8-40-sa-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-1-pc-base-ruger-american-la-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-1-pc-base-ruger-american-sa-matte-black-model-171/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-1-pc-base-savage-110-rnd-rcvr-6-48-8-40-sa-20-moa/
@@ -4751,7 +4701,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-1-pc-base-winchester-xpr-la-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-1-pc-base-winchester-xpr-sa-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-1-pc-rail-20-moa-weatherby-307-long-action/
-https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-1-pc-rail-20-moa-weatherby-307-short-action/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-1-pc-rail-weatherby-vanguard-short-action-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-1pc-base-for-winchester-mod-70-short-action/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-scope-rings-high-matte-30-mm/
@@ -4774,15 +4723,13 @@ https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-browning-x-bolt-2-rail-la/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-browning-x-bolt-rail-sa/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-browning-x-bolt-rail-sa-20-moa/
-https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-browning-x-bolt-rail-ssa-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-cva-cascade-rail-la-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-cva-cascade-rail-sa-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-low-matte-rings-1-in/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-marlin-336-rail-1-piece/
-https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-rail-tikka-t3-t3x-matte/
+https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-browning-x-bolt-rail-ssa-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-rail-browning-x-bolt-1-laong-action/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-remington-700-rail-la-adaptable/
-https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-remington-700-rail-sa-adaptable/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-remington-783-rail-sa/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-rings-35mm-high-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-cross-slot-ruger-10-22-rail-20-moa/
@@ -4800,7 +4747,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-remin
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-remington-783-sa-20-moa-cross-slot-1-piece-rail/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-ring-base-for-weatherby-mkv-9-lug-30mm-medium-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-ring-mount-tikka-t-3-t3x-hunter-2-pc-1-medium/
-https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-ring-mounts-wby-mk-v-6-lug-2-pc-30mm-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-ringmounts-tikka-t-3-t3x-hunter-2-pc-1-med/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-ringmounts-winchester-70-2-pc-30mm-medium/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-backcountry-savage-10-110-8-40-1-rings-high/
@@ -4892,7 +4838,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/leupold-mark-ims-35mm-opt
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-marlin-336r-scope-base-gloss-1-pc/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-marlin-336r-scope-base-matte-1-pc/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-mauser-98-scope-base-matte-2-pcs/
-https://zixutang1996-eng.github.io/the-optics-report/p/leupold-mounting-plate-for-cz-75-pistols/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-one-piece-base-remington-700-rh-sa-silver/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-open-range-cross-slot-rings-1/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-open-range-cross-slot-rings-30mm/
@@ -4959,7 +4904,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/leupold-qr-scope-rings-hi
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-qr-rings-30mm-high-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-qr-rings-30mm-low-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-qr-rings-34mm-super-high-matte-black/
-https://zixutang1996-eng.github.io/the-optics-report/p/leupold-qr-sako-scope-base-matte-2-pcs/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-qr-scope-rings-high-gloss-30-mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-qr-t-c-black-diamond-2pc-bases/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-qr-t-c-encore-omego-scope-base-matte-1-pc/
@@ -5031,7 +4975,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/leupold-rifleman-gen-2-ri
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-rifleman-gen-2-medium-rings-30-mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-rifleman-gen-2-1-pc-base-marlin-336/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-rifleman-gen-2-1-pc-base-ruger-10-22/
-https://zixutang1996-eng.github.io/the-optics-report/p/leupold-rifleman-gen-2-1-pc-base-savage-110-axis-adaptable/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-rifleman-gen-2-2-pc-base-savage-10-110-round-rear-rcvr-adaptable/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-rifleman-gen-2-2-pc-base-winchester-xpr/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-rifleman-gen2-1-high-rings/
@@ -5121,7 +5064,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/leupold-std-2-pc-bases/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-std-2-pce-base-for-browning-a-bolt-long-rear/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-std-30-mm-ring-med-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-std-30mm-high-rings-matte/
-https://zixutang1996-eng.github.io/the-optics-report/p/leupold-std-scope-rings-30mm-low-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-std-30mm-low-rings-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-std-30mm-medium-rings-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-std-base-blr-gloss/
@@ -5132,7 +5074,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/leupold-std-browning-a-bo
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-std-browning-blr-2pc-bases/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-std-browning-x-bolt-2pc-scope-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-std-browning-x-bolt-2pc-base/
-https://zixutang1996-eng.github.io/the-optics-report/p/leupold-std-browning-x-bolt-base-and-ring-combo/
+https://zixutang1996-eng.github.io/the-optics-report/p/leupold-std-ext-1-high-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-std-marlin-336r-1-pc-base-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-std-medium-rings-770-set-49902/
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-std-rem-700-long-range-rh-sa-1-pc-base-matte-blk/
@@ -5201,7 +5143,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/magview-gear-phone-plate-
 https://zixutang1996-eng.github.io/the-optics-report/p/magview-phone-plate-3-pack/
 https://zixutang1996-eng.github.io/the-optics-report/p/marlin-mr7-win-70-browning-a-bolt-weaver-47-top-rear-mount-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/match-rings-weaver-medium-30mm-2pc/
-https://zixutang1996-eng.github.io/the-optics-report/p/maxima-warne-201m-1-inch-pa-medium-matte-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/mcarbo-keltec-sub2000-optic-mount-left-hand/
 https://zixutang1996-eng.github.io/the-optics-report/p/mcmillan-mccann-mirs-rail-20moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-rail-40-moa-cz-455/
@@ -5221,6 +5162,8 @@ https://zixutang1996-eng.github.io/the-optics-report/p/mdt-browning-long-action-
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-elite-35mm-high-scope-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-elite-35mm-medium-scope-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-elite-scope-rings/
+https://zixutang1996-eng.github.io/the-optics-report/p/mdt-elite-scope-rings-30mm-high-1-25-102714-blk/
+https://zixutang1996-eng.github.io/the-optics-report/p/mdt-elite-scope-rings-30mm-medium-1-0-102771-blk/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-elite-scope-rings-30mm-low/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-elite-scope-rings-30mm-medium/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-elite-scope-rings-34mm/
@@ -5229,6 +5172,8 @@ https://zixutang1996-eng.github.io/the-optics-report/p/mdt-elite-scope-rings-34m
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-howa-1500-20moa-scope-rail/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-howa-1500-long-action-20moa-scope-rail/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-howa-1500-mini-20moa-scope-rail/
+https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-lightweight-1-high-scope-rings/
+https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-lightweight-1-low-scope-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-30mm-high-black-scope-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-lightweight-scope-rings-premier-30mm-medium-1-00/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-lightweight-scope-rings-premier-30mm-x-high-1-50/
@@ -5238,11 +5183,11 @@ https://zixutang1996-eng.github.io/the-optics-report/p/mdt-m-lok-rail-pic-rail-4
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-m-lok-picatinny-rail-2-5-5-slot/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-m-lok-4-0-picatinny-rail/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-m-lok-6-5-picatinny-rail/
-https://zixutang1996-eng.github.io/the-optics-report/p/mdt-m-lok-arca-rail-7/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-m-lok-7-9-picatinny-rail/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-m-lok-9-4-picatinny-rail/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-m-lok-arca-3-3-rail/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-m-lok-arca-7-long-rail-black-anodized-m-lok-mount/
+https://zixutang1996-eng.github.io/the-optics-report/p/mdt-m-lok-arca-rail-7/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-m-lok-arca-rail-8-6-blk/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-m-lok-picatinny-rail-5-5-12-slot/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-mossberg-patriot-long-action-20moa-scope-rail/
@@ -5266,8 +5211,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-lightweight-s
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-30mm-scope-rings-med/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-medium-34mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-34mm-x-high-1-50-black-scope-rings/
-https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-lightweight-1-high-scope-rings/
-https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-lightweight-1-low-scope-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-lightweight-1-medium-scope-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-lightweight-1-x-high-scope-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-lightweight-30mm-low-scope-rings/
@@ -5276,9 +5219,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-lightweight-s
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-rings-34-mm-x-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-scope-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-scope-rings-1-med-1-00/
-https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-scope-rings-1-lightweight-precision-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-scope-rings-30mm-med-1-00/
-https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-scope-rings-30mm-lightweight-precision-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-scope-rings-34-mm-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-scope-rings-34mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-premier-scope-rings-diameter-34mm-height-medium-1-00in/
@@ -5365,8 +5306,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/nightforce-x-treme-duty-u
 https://zixutang1996-eng.github.io/the-optics-report/p/nikko-stirling-platinum-1-medium-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/nikko-stirling-platinum-mount-1-inch-weaver-style-medium/
 https://zixutang1996-eng.github.io/the-optics-report/p/nikon-switchview-zoom-ring-extension-1-p-series/
-https://zixutang1996-eng.github.io/the-optics-report/p/nikon-switchview-zoom-ring-extension-1-buckmasters/
-https://zixutang1996-eng.github.io/the-optics-report/p/nikon-switchview-zoom-ring-extension-30mm-prostaff-7-p-308/
 https://zixutang1996-eng.github.io/the-optics-report/p/nucleus-k31-scope-mount-picatinny-rail-center-mounted/
 https://zixutang1996-eng.github.io/the-optics-report/p/olight-osight-picatinny-adapter-plate-rma-osp091/
 https://zixutang1996-eng.github.io/the-optics-report/p/olight-osight-picatinny-adapter-plate-rma-osp157/
@@ -5622,7 +5561,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/sako-optilock-rings-30mm-
 https://zixutang1996-eng.github.io/the-optics-report/p/sako-optilock-base-for-sako-85-xs-sm-75-i-iii-short/
 https://zixutang1996-eng.github.io/the-optics-report/p/sako-optilock-bases/
 https://zixutang1996-eng.github.io/the-optics-report/p/sako-optilock-blued-base/
-https://zixutang1996-eng.github.io/the-optics-report/p/sako-optilock-l-a-scope-mount-blued/
 https://zixutang1996-eng.github.io/the-optics-report/p/sako-optilock-l-a-stainless-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/sako-optilock-ring-1-tube-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/sako-optilock-ring-mount-sako-75-85-1-low-blued-steel/
@@ -5636,7 +5574,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/sako-optilock-rings-1-ext
 https://zixutang1996-eng.github.io/the-optics-report/p/sako-optilock-rings-1-medium-phosphated/
 https://zixutang1996-eng.github.io/the-optics-report/p/sako-optilock-rings-30mm-high-blued/
 https://zixutang1996-eng.github.io/the-optics-report/p/sako-optilock-rings-30mm-medium-blued/
-https://zixutang1996-eng.github.io/the-optics-report/p/sako-optilock-rings-30mm-medium-phosphated/
 https://zixutang1996-eng.github.io/the-optics-report/p/sako-optilock-rings-34mm-low-phosphated/
 https://zixutang1996-eng.github.io/the-optics-report/p/sako-optilock-rings-34mm-medium-phosphated/
 https://zixutang1996-eng.github.io/the-optics-report/p/sako-optilock-ss-30mm-medium-rings/
@@ -5752,7 +5689,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/sig-sauer-optic-juliet5-m
 https://zixutang1996-eng.github.io/the-optics-report/p/sig-sauer-optic-juliet6-magnifier-6x24mm-flip-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/sig-sauer-optics-juliet3-micro-magnifier-3x22mm-flip-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/sig-sauer-optics-juliet4-magnifier-4x24mm-flip-mount/
-https://zixutang1996-eng.github.io/the-optics-report/p/sig-sauer-romeo1-handgun-mounting-kit-for-s-w-core/
 https://zixutang1996-eng.github.io/the-optics-report/p/sig-sauer-romeo1-handgun-mounting-kit-sig-sauer-p320/
 https://zixutang1996-eng.github.io/the-optics-report/p/sig-sauer-romeo1-red-dot-mount-kit-glock-mos/
 https://zixutang1996-eng.github.io/the-optics-report/p/simmons-1-matte-medium-rings/
@@ -5792,11 +5728,11 @@ https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-isms-deltapoint-int
 https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-isms-mount-30mm-0-moa-1-18-sp-3001/
 https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-isms-mount-30mm-20-moa-1-18-sp-3601/
 https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-qdp-3602-scope-mount-30mm-h-38mm-1-5-6mil-quick-detachable-mount/
-https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-isms-mount-34mm-0-moa-1-18-sp-4001c/
-https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-isms-mount-34mm-0-moa-1-5-sp-4002c/
 https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-qdp-4002-34mm-tube-rings-0mil-0moa-quick-detach-black/
-https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-sp-4602c-scope-mount-34mm-h-38mm-1-5-6mil-picatinny-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-qdp-4602-scope-mount-34mm-h-38mm-1-5-6mil-quick-detachable-mount/
+https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-isms-mount-gen3-34mm-0-moa-1-18-sp-4001cm/
+https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-isms-mount-gen3-34mm-0-moa-1-5-sp-4002cm/
+https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-isms-mount-gen3-34mm-20-moa-1-5-sp-4602cm/
 https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-isms-optic-mount-gen3-high-30mm-20-moa-cantilever/
 https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-isms-optic-mount-gen3-high-34mm-0-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-isms-optic-mount-gen3-high-34mm-0-moa-cantilever/
@@ -5890,7 +5826,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/sulun-arms-sr-45-src-45-p
 https://zixutang1996-eng.github.io/the-optics-report/p/sulun-arms-sr-45-src-45-picatinny-rail-satin-nickel/
 https://zixutang1996-eng.github.io/the-optics-report/p/summit-car-window-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/sun-optics-1-piece-aluminum-scope-base-for-ruger-10-22-stainless/
-https://zixutang1996-eng.github.io/the-optics-report/p/sun-optics-1-piece-aluminum-scope-base-for-ruger-10-22/
 https://zixutang1996-eng.github.io/the-optics-report/p/sun-optics-1-piece-tactical-scope-base-for-remington-700-l-a-sm1502/
 https://zixutang1996-eng.github.io/the-optics-report/p/sun-optics-1-piece-tactical-scope-base-for-remington-700-s-a-sm1500/
 https://zixutang1996-eng.github.io/the-optics-report/p/sun-optics-1-piece-tactical-scope-base-for-ruger-all-american-l-a-sm4503/
@@ -5910,7 +5845,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/sun-optics-base-savage-ax
 https://zixutang1996-eng.github.io/the-optics-report/p/sun-optics-browning-a-bolt-2-pc-scope-base-sm2520/
 https://zixutang1996-eng.github.io/the-optics-report/p/sun-optics-medium-height-1-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/sun-optics-remington-700-2-pc-scope-base/
-https://zixutang1996-eng.github.io/the-optics-report/p/sun-optics-riflescope-rings-for-11mm-dovetail-recoil-1-fixed-medium/
 https://zixutang1996-eng.github.io/the-optics-report/p/sun-optics-savage-tactical-1-piece-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/sun-optics-side-scope-mount-for-mossberg-835-535-12ga-sm4585/
 https://zixutang1996-eng.github.io/the-optics-report/p/sun-optics-sunoptics-low-rings-1/
@@ -6033,9 +5967,9 @@ https://zixutang1996-eng.github.io/the-optics-report/p/talley-fierce-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-fierce-rival-picatinny-rail/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-fixed-scope-ring-system-1-matte-high-trfsmh1/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-fixed-scope-rings/
+https://zixutang1996-eng.github.io/the-optics-report/p/talley-henry-h014-long-ranger-picatinny-rail/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-marlin-picatinny-rail-336-1895-1894-camp-carbine-base-standard/
 https://zixutang1996-eng.github.io/the-optics-report/p/henry-talley-long-ranger-picatinny-rail-h014-series/
-https://zixutang1996-eng.github.io/the-optics-report/p/talley-henry-marlin-rossi-lightweight-alloy-scope-rings-30mm-low/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-howa-super-lite-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-kimber-8400-picatinny-rail/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-kimber-8400-rings/
@@ -6076,7 +6010,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/talley-picatinny-base-for
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-picatinny-base-for-ruger-american-long-action/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-picatinny-base-for-weatherby-mark-v-magnum-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-picatinny-base-for-winchester-xpr-long-action/
-https://zixutang1996-eng.github.io/the-optics-report/p/talley-picatinny-base-ruger-10-22-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-picatinny-rail-for-savage-revel-lever-action-rifle/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-p0m252759-picatinny-rail-for-tikka-t1x-20-moa-right-hand/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-picatinny-rail-short-action-rem-700-cva-paramount/
@@ -6154,6 +6087,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/talley-tikka-t1x-picatinn
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-tikka-t1x-picatinny-rail-rh-0-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-tikka-t1x-rings-1-medium/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-tikka-t1x-scope-mounts-1-inch-low-black/
+https://zixutang1996-eng.github.io/the-optics-report/p/talley-tikka-t3-t3x-scope-mount-1-low-black-anodized/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-tikka-t3-t3x-scope-mount-1-low-silver/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-tikka-t3-t3x-scope-mount-1-medium-black-anodized/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-tikka-t3-t3x-scope-mount-30mm-extra-low-black-anodized/
@@ -6169,7 +6103,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/talley-tikka-t3-t3x-scope
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-tikka-t3-t3x-knight-mk-85-scope-mounts-1-inch-low-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-tikka-t3-t3x-knight-mk-85-scope-mounts-30mm-high-black-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-tikka-t3-t3x-knight-mk-85-scope-mounts-34mm-medium-black/
-https://zixutang1996-eng.github.io/the-optics-report/p/talley-weatherby-307-8-40-screws-picatinny-rail-long-action-0-moa-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-weatherby-307-8-40-screws-picatinny-rail-long-action-20-moa-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-p0m252705-picatinny-base-for-weatherby-accumark-magnum/
 https://zixutang1996-eng.github.io/the-optics-report/p/talley-weatherby-mark-v-scope-mount-6-lug-non-magnum-1-high-black-anodized/
@@ -6274,8 +6207,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/tikka-t3x-backcountry-hun
 https://zixutang1996-eng.github.io/the-optics-report/p/tikka-sako-optilock-rings-1-low-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/tikka-sako-optilock-rings-30mm-low-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/sako-optilock-rings-30mm-blued/
-https://zixutang1996-eng.github.io/the-optics-report/p/tommy-picatinny-rail-for-henry-homesteader/
-https://zixutang1996-eng.github.io/the-optics-report/p/top-mount-base-browning-lever-action-25-black-poly-bag/
 https://zixutang1996-eng.github.io/the-optics-report/p/tps-products-35mm-x-low-7075-alloy/
 https://zixutang1996-eng.github.io/the-optics-report/p/traditions-1-pc-base-for-tradtitions-break-open-models-aluminum/
 https://zixutang1996-eng.github.io/the-optics-report/p/traditions-1-medium-rings-and-rail-package-nickel/
@@ -6284,6 +6215,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/traditions-picatinny-base
 https://zixutang1996-eng.github.io/the-optics-report/p/traditions-pursuit-weaver-one-piece-scope-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/traditions-scope-base-blued-2-pc-fits-lighting-buckhunter/
 https://zixutang1996-eng.github.io/the-optics-report/p/traditions-see-thru-scope-rings-1/
+https://zixutang1996-eng.github.io/the-optics-report/p/tricer-arca-plate/
 https://zixutang1996-eng.github.io/the-optics-report/p/tricer-road-hunter-window-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-acog-1-5x16s-compact-dual-iluminated-green-ring-center-dot-reticle-low-/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-cantilever-q-loc-mount-30mm-1-93-height/
@@ -6304,7 +6236,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-rmr-mounting-kit
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-rmr-sro-45-degree-offset-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-rmr-sro-45deg-offset-rail-adapter/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-rmr-sro-picatinny-mount-low/
-https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-rmr-sro-pistol-mount-for-sig-sauer/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-rmr-pistol-mount-for-smith-wesson-m-p/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-rmr-sro-pistol-mount-springfield-xdm/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-rmr-sro-quick-release-45-deg-offset-mount/
@@ -6313,9 +6244,9 @@ https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-rmr-sro-quick-re
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-tall-picatinny-rail-mount-for-rmr/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-vcog-rmr-mounting-adapter/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-rmr-cc-q-loc-quick-release-mount-low/
+https://zixutang1996-eng.github.io/the-optics-report/p/truglo-45-offset-picatinny-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-45o-offset-picatinny-rail-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-lightweight-scope-rings-1-medium/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-lightweight-scope-rings-1-tube-medium-height-2-screws-rimfire-airgun/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-optic-rail-scope-base-for-remington/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-quad-scope-rings-weaver-pic-mount-1-medium/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-red-dot-saddle-mount-for-mossberg-835-12gauge/
@@ -6325,17 +6256,11 @@ https://zixutang1996-eng.github.io/the-optics-report/p/truglo-ruger-10-22-picati
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-ruger-10-22-red-dot-mount-for-vortex-doctor-optics/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-saddle-mount-for-mossberg-835-12-ga-blk/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-saddle-mount-for-mossberg-935-12-ga-blk/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-scope-mounting-adapter-3-8/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-scope-rings-weaver-picatinny-style-1-tube-medium-height-cnc-machined-alum/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-tactical-1-piece-scope-mount-1-black-tg8963b/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-tactical-1-piece-scope-mount-30mm-black-tg8964b/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-tru-glo-3-8-to-picatinny-adapter/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-tru-tec-tec-micro-glock-compatible-red-dot-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-tru-tec-tec-micro-m-p-compatible-red-dot-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-tru-tec-tec-micro-cz-p10-compatible-red-dot-mount/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-tg-tg8961b2-rings-quad-high-1-wvr-pic-blk/
 https://zixutang1996-eng.github.io/the-optics-report/p/umarex-universal-bridge-optic-mount-2211282/
-https://zixutang1996-eng.github.io/the-optics-report/p/umarex-ux-adapter-plate-set-for-mos-4-pk/
 https://zixutang1996-eng.github.io/the-optics-report/p/unity-tactical-fast-comp-series-mount-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/unity-tactical-fasttm-lpvo-scope-mount-30mm-34mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/unity-tactical-fasttm-mount-for-holosun-aems/
@@ -6416,8 +6341,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vmc-hooks-vmc-crossover-w
 https://zixutang1996-eng.github.io/the-optics-report/p/vmc-hooks-vmc-wacky-neko-ring-6mm-15-pack-nkrc6/
 https://zixutang1996-eng.github.io/the-optics-report/p/volquartsen-flat-top-picatinny-rail-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/volquartsen-flat-top-picatinny-rail-silver/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-1-inch-pro-rings-low-set-of-2/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-1-inch-pro-rings-medium-set-of-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-1-pro-rings-low-set-of-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-1-pro-rings-medium-set-of-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-1-inch-pro-rings-low-set-of-2-2/
@@ -6430,6 +6353,8 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-30-mm-extra-high-t
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-30mm-medium-tactical-ring/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-30mm-pro-rings-extra-high-set-of-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-30-mm-pro-rings-high-set-of-2/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-series-30-mm-rings-medium-set-of-2/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-34-mm-pro-med-set-of-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-rings-34mm-medium-set-of-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-45-degree-red-dot-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-45deg-side-mount/
@@ -6448,15 +6373,13 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-cantilever-ring-mo
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-cantilever-ring-mount-30mm-with-2-offset/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-cantilever-ring-mount-30mm-with-3-offset/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-cantilever-ring-mount-1-inch-tube-2-inch-offset/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-car-window-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-car-window-mount-pan-head/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-hunter-rings-1-medium/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-hunter-1-inch-riflescope-rings-medium/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-hunter-30mm-high-mount-ring-set-of-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-hunter-rings-1-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-hunter-rings-1-inch-low/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-hunter-rings-set-of-2-1-high/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-hunter-rings-set-of-2-1-medium/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-hunter-rings-set-of-2-30mm-low/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-hunter-rings-30mm-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-hunter-rings-30mm-low/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-hunter-30mm-riflescope-rings-medium/
@@ -6486,6 +6409,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-precision-diving-b
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-precision-matched-rings-30mm-height-0-87-22-1mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-precision-matched-rings-30mm-height-0-97-24-64mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-precision-matched-rings-30mm-tube-0-97-weaver/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-precision-matched-rings-30mm-height-1-26-32-0mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-precision-matched-rings-30mm-height-1-45-36-8mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-precision-matched-rings-34mm-tube-1-00/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-precision-matched-rings-34mm-tube-1-10/
@@ -6504,8 +6428,8 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-razor-handg
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-razor-red-dot-low-dovetail-mount-for-glock-10mm-and-45-pistols/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-razor-red-dot-low-rail-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-impact-4000-ballistic-rail-mounted-laser-range-finder-geoballistic/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-precision-extended-cantilever-mount-30mm/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-precision-extended-cantilever-mount-34mm/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-precision-extended-cantilever-mount-30mm-20-moa/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-precision-extended-cantilever-mount-34mm-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-pro-12-o-clock-red-dot-mount-30mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-pro-12-o-clock-red-dot-mount-34mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-pro-45-deg-offset-picatinny-mount/
@@ -6522,7 +6446,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-red-dot-pic
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-sport-cantilever-mount-1-00/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-cantilever-2-offset-ring-mount-30mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pic-rail-rem-short-20-moa/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pic-rail-savage-long-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pic-rail-xbolt-long-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-picatinny-remington-700-rail-short-action/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-picatinny-rail-bergara-premier-shot-20-moa/
@@ -6561,7 +6484,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-precision-extended
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-precision-extended-cantilever-mount-34mm-tube-1-574-0-moa-cm-534/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-precision-extended-cantilever-ring-mount-35mm-1-574-h-discontinued/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-precision-matched-1-76-weaver-scope-rings/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-precision-matched-rings-30mm-height-1-26-32-0mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-precision-matched-rings-34mm-0-92-pmr-34-92/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-precision-matched-rings-30mm-0-87-22-1mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-precision-matched-rings-30mm-0-97-24-6mm-weaver/
@@ -6589,24 +6511,26 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-car-window-mou
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-extended-cantilever-1-inch/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-extended-cantilever-34mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-rifle-clamp-tripod-mount/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-rings-34mm-medium-pr34-m/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-rings-1-inch-2-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-rings-1-inch-low-pr1-l/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-rings-1-inch-medium-0-95-24-1mm-2-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-rings-30mm-2-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-rings-30mm-extra-high-1-54-39-1mm-pr30-xh/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-scope-rings-high-30-mm/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-scope-rings-30mm-medium-1/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-rings-30mm-medium-1-0-25-4mm-pr30-m/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-rings-34mm-2-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-pro-riflescope-rings-34mm-tube-1-45-high-pr34-h/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-rings-34mm-hight-1-45-set-of-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-34mm-rings-medium-1-10-27-94mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-rings-med-30mm/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-scope-rings-30mm-medium-1-2/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-series-30-mm-rings-medium-set-of-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-series-30mm-tube-rings-matte-extra-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-series-30mm-high/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-series-34mm-medium-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-series-picatinny-rings-1-medium-matte-black-pr1-m/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-series-picatinny-rings-30mm-extra-high-matte-black-pr30-xh/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-scope-rings-30mm-medium-1/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-series-ring-1-low-0-75/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-scope-rings-medium-1-in/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-series-scope-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-professional-series-2-rings/
@@ -6630,8 +6554,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-single-ring-medium
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-cantilever-2-offset-ring-mount-1/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-series-1-tube-rings-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-series-1-tube-rings-medium/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-1-inch-high-riflescope-rings-spt1-h-pair/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-1-inch-medium-riflescope-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-riflescope-rings-30mm-high-1-1-2-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-riflescope-rings-30mm-low-80-inch-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-series-30mm-tube-rings-medium/
@@ -6657,7 +6579,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-riflescope-r
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-riflescope-rings-30mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-riflescope-rings-30mm-extra-high-1-5-2-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-riflescope-rings-30mm-high-1-1-spt30-h/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-riflescope-rings-30mm-high-1-1-2-rings-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-riflescope-rings-30mm-low-0-80-2-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-riflescope-rings-30mm-medium-0-90-2-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-rings-30mm-extra-high-1-5/
@@ -6666,9 +6587,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-ring-1-high-
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-ring-1-low-80/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-ring-1-medium-90/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-rings-1-medium-90-set-of-2/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-rings-1-inch-low-0-80-inch-pair/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-rings-30mm-high-1-10-inch-pair/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-riflescope-rings-30mm-low-80-inch/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-rings-30mm-medium-90-set-of-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-scope-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-series-rings-1-inch-high-1-1-inch/
@@ -6704,8 +6622,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-vmx-3t-magnifier-3
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-votex-cantilever-30mm-mount-3-offset/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortexprecision-matched-rings-30mm-med/
 https://zixutang1996-eng.github.io/the-optics-report/p/warne-1-inch-1-piece-msr-mount-matte/
-https://zixutang1996-eng.github.io/the-optics-report/p/warne-1-inch-pa-high-matte-rings/
-https://zixutang1996-eng.github.io/the-optics-report/p/warne-1-inch-pa-medium-matte-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/warne-1-medium-qd-rings-matte-ruger-1-mini-14-30/
 https://zixutang1996-eng.github.io/the-optics-report/p/warne-1-medium-rimfire-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/warne-1-piece-mountain-tech-tactical-rail-savage-short-action/
@@ -6731,7 +6647,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/warne-34mm-pa-low-matte-r
 https://zixutang1996-eng.github.io/the-optics-report/p/warne-34mm-pa-medium-matte-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/warne-514lm-warne-30mm-qd-medium-matte-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/warne-6108m-6108m-red-dot-shotgun-rib-reflex-mount-black/
-https://zixutang1996-eng.github.io/the-optics-report/p/warne-7215m-30mm-rings-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/warne-721m-1-medium-rimfire-rings-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/warne-7757m-11mm-picatinny-rail-15-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/warne-7t1xm-tikka-t1x11mm-picatinny-rail-adapter/
@@ -6855,7 +6770,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weatherby-vanguard-1-piec
 https://zixutang1996-eng.github.io/the-optics-report/p/weatherby-vanguard-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-11-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-11-top-mount-aluminum-base/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-11-top-mount-aluminum-base-gloss-browning-1885-rem-30-720-48011/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-12-rem-514-win-74-top-mount-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-12-scope-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-12-top-mount-aluminum-base/
@@ -6925,7 +6839,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-65-top-mount-alumi
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-67-top-mount-aluminum-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-7-top-mount-aluminum-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-71a-top-mount-aluminum-base/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-72-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-72-top-mount-aluminum-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-75-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-75-cva-staghorn-rem-788-front-top-mount/
@@ -6950,7 +6863,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-to-10-top-mount-al
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-3-8-to-weaver-22-tip-off-adapter-bases/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-3-b-side-mount-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-remington-870-11-87-1100-12ga-20ga-saddel-mount/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-multi-slot-bases-savage-axis-1-2-8-40/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-39-aluminum-gloss/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-22-calibre-1-high-top-mount-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-22-scope-rings-medium-matte-1-in/
@@ -6973,14 +6885,10 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-1-sure-grip-rings-
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-1-x-high-detachable-top-mount-rings-gloss/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-1-x-high-detachable-top-mount-rings-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-1-x-high-sure-grip-windage-adjustable-rings-matte/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-1-piece-extended-multi-slot-picatinny-ruger-american-sa-scope-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-1-piece-extended-multi-slot-tactical-winchester-70-sa/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-1-piece-scope-base-with-1-integral-rings-cva-traditions/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-1inch-ring-4-hole-picatinny-high-matte-clam/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-1-high-scope-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-2-piece-top-mount-base-browning-x-bolt-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-2-piece-top-mount-base-browning-x-bolt-silver/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-2-piece-top-mount-base-mossberg-500-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-2-piece-top-mount-base-ruger-10-22-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-22-tip-off-quad-lock-49053/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-30mm-extra-high-matte-rings/
@@ -6991,10 +6899,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-3a-detachable-scop
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-4-hole-skeleton-30mm-rings-extra-high-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-4-hole-skeleton-30mm-medium-scope-rings-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-4-hole-skeleton-rings/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-4-hole-skeleton-weaver-rings-1-high-matte-black-48361/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-4-hole-skeleton-weaver-rings-30mm-high-matte-black-48366/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-4-hole-skeleton-weaver-rings-30mm-low-matte-black-48364/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-4-hole-skeleton-weaver-rings-30mm-medium-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-421m-classic-aluminum-base-for-remington-model-7/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-48015-top-mount-aluminum-scope-base-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-48016-top-mount-aluminum-scope-base-black/
@@ -7036,7 +6940,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-base-417-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-base-418-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-base-429-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-base-46m-matte/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-base-47-gloss/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-base-54-gloss/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-base-61-gloss/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-base-62-gloss/
@@ -7157,22 +7060,15 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-detachable-top-mou
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-detachable-top-mount-rings-30mm-low-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-detachable-top-mount-scope-rings-30mm-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-detachable-top-mount-scope-rings-extra-high-matte-1-in-2/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-detachable-top-mount-base-1-piece-marlin-mossberg-western-field-standard-/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-detachable-top-mount-base-1-piece-remington-savage-ithaca-standard-mount-/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-detachable-top-mount-base-remington-bsa-weatherby-s-w-black-48036/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-detachable-top-mount-base-sako-finnwolf-winchester-88-blk/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-detachable-top-mount-base-savage-standard-rear-mount-blk/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-detachabletop-mount-1-rings/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-ext-multi-slot-base-rug-amer-la-black-matte-base-picatinnyclam-99468/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-ext-multi-slot-base-win-model-70-la-black-matte-base-picatinny-clam/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-ext-multi-slot-savage-110-la-8-40-0moa-matte-black-scope-base-clam/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-extended-mult-slot-tactical-picatinny-style-base-rem-700sa-20moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-extended-multi-slot-base-rem-700-la-howa-1500-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-extended-multi-slot-scope-mount-la/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-extended-multi-slot-base-tikka-t3x-la-sa/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-extended-multi-slot-bases-savage-axis-20-moa/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-extended-multi-slot-one-piece-base-picatinny-weaver-compatible-savage-axi/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-extended-multi-slot-one-piece-base-picatinny-weaver-compatible-tikka-t3x-/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-four-hole-1-xx-high-picatinny-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-four-hole-30mm-x-high-rings-in-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-four-hole-skeleton-scope-ring-medium-matte-30-mm/
@@ -7194,7 +7090,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-grand-slam-dovetai
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-grand-slam-dovetail-bases-for-browning-a-bolt-blk-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-grand-slam-front-base-s46/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-grand-slam-lever-lok-rings-1-high-silver/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-grand-slam-positive-dovetail-rings-1-extra-high-gloss-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-grand-slam-rear-base-for-sauer-202/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-grand-slam-rings-1-extra-high/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-grand-slam-rings-30mm-high-49309/
@@ -7284,6 +7179,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-multi-slot-617-cva
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-multi-slot-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-multi-slot-base-417t/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-multi-slot-base-for-savage-axis-axis-ii-8-40-screws/
+https://zixutang1996-eng.github.io/the-optics-report/p/weaver-multi-slot-bases-savage-axis-1-2-8-40/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-multi-slot-remington-700-s-a-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-multi-slot-savage-a22-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-multi-slot-savage-axis-506-scope-base/
@@ -7343,8 +7239,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-rem-783-base-matte
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-rem-783-short-action-matte-multi-slot-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-rem-870-429m-scope-base-black-1-pc/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-remington-597-multi-slot-base/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-remington-700-short-action-multi-slot-weaver-rail/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-remington-700-short-action-tactical-extended-multi-slot-scope-base-20-moa/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-remington-700-silver-top-mount-base-pair/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-remington-7400-top-base-mount-pair-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-remington-870-multi-slot-base/
@@ -7374,7 +7268,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-savage-110-112-114
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-savage-64-603-multi-slot-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-savage-67-93-scope-base-black-1-pc/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-savage-99-1985-1899-14-scope-base-black-1-pc/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-savage-a22-matte-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-savage-a22-multi-slot-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-savage-axis-1-2-post-june-2021-multi-slot-base/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-savage-axis-20-moa-extended-multi-slot-bases/
@@ -7415,7 +7308,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-style-scope-rings-
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-super-grip-22-tip-off-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-sure-grip-1-med-windage-adjustable-rings-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-sure-grip-1-rings-xhigh-adjustable-windage-black-matte/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-sure-grip-weaver-rings-1-high-matte-black-49164/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-surethread/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-swivel-stud-to-picatinny-rail-adaptor/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-t0-11-base/
@@ -7425,22 +7317,9 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-30mm-high
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-30mm-low-black-matte-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-34mm-6-hole-picatinny-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-34mm-high-6-hole-picatinny-rings/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-4-hole-picatinny-ring-30mm-extra-high-matte-black-99518/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-4-hole-picatinny-ring-30mm-high-matte-black-99517/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-4-hole-picatinny-rings-30mm-low-matte-black-99515/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-4-hole-picatinny-rings-30mm-medium-matte-black-99516/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-4-hole-skeleton-30mm-high-rings-matte-blk/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-6-hole-picatinny-rings-1-extra-high-matte-black-99690/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-6-hole-picatinny-rings-1-high-matte-black-99689/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-6-hole-picatinny-rings-1-medium-matte-black-99688/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-6-hole-picatinny-rings-30-mm-extra-high-black-matte/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-6-hole-picatinny-rings-30mm-low-matte-black-99692/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-6-hole-picatinny-rings-30mm-medium-matte-black-99693/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-6-hole-picatinny-rings-34mm-extra-extra-high-matte-black-99686/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-6-hole-weaver-rings-1-xx-high-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-extended-multi-slot-base-for-savage-110-111-112-114-116-la-20-mo/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-extended-multi-slot-base-with-20-moa-savage-10-11-12-14-16-alumi/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-extended-multi-slot-base-with-20-moa-savage-110-ba-stealth-and-1/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-extended-multi-slot-base-99501/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-tactical-extended-multi-slot-base-mossberg-patriot-la/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-extended-multi-slot-base-for-remington-700-sa-20-moa/
@@ -7520,7 +7399,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-13-scope
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-15-scope-base-black-1-pc/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-16-scope-base-matte-1-pc/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-2-pc-base-411-t-c-blk/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-2-pc-base-mossberg-patriot-blk/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-2-pc-base-remington-783-blk/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-2-pc-base-savage-a17-a22-blk/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-36s-scope-base-silver-1-pc/
@@ -7608,7 +7486,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-653
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-68/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-75/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-9/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-93/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-93a-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-95-gloss-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-95/
@@ -7629,7 +7506,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-no-
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-no-25/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-no-418-matte-fits-cva-traditions/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-no-429-matte/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-93-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-one-piece/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-pair-remington-783-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-pair-winchester-94/
@@ -7650,7 +7526,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-sav-99-1
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-scope-base-2-silver/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-scope-base-61s-silver/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-rings-1-high-extension/
-https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-weaver-rings-1-low-matte-black-49040/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-extension-scope-base-40a-rem-700-ruger-m77-weathrby-mark-v/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-scope-base-16-gloss/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-top-mount-base-25-gloss-black/
@@ -7683,7 +7558,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/weaver-3b-one-piece-side-
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-15-top-mount-scope-base-blk/
 https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-engineering-anti-cant-indicator-picatinny-rail-hinged-matte/
 https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-msr-cantilever-30mm-scope-mount/
-https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-scope-mounting-combo-kit-1-and-30mm-545454/
 https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-sporter-bi-weaver-style-pic-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-sporter-rings/
 https://zixutang1996-eng.github.io/the-optics-report/p/winchester-model-70-steel-2-piece-scope-base-set/
@@ -7747,17 +7621,14 @@ https://zixutang1996-eng.github.io/the-optics-report/p/strike-industries-rex-ris
 https://zixutang1996-eng.github.io/the-optics-report/p/strike-industries-t1-riser-mount-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/swampfox-optics-rebel-riser-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/tru-glo-truglow-picatinny-riser-mounts/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-picatinny-riser-1-pc-mount-0-5-in-2/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-1-piece-riser-mount-75-height-picatinny-aluminum-black-tg8980b/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-1-inch-one-piece-picatinny-riser-mount/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-45-offset-picatinny-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-picatinny-riser-mount-2-piece-0-5-height/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-picatinny-riser-mount-2-piece-0-75-height/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-picatinny-riser-mount-2-piece-1-height/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-picatinny-riser-mounts-1-2-h-4-l/
+https://zixutang1996-eng.github.io/the-optics-report/p/truglo-picatinny-riser-1-pc-mount-0-5-in-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-riser-mount-picatinny-1-2-1-piece/
 https://zixutang1996-eng.github.io/the-optics-report/p/truglo-riser-mount-picatinny-1-2-2-pc/
-https://zixutang1996-eng.github.io/the-optics-report/p/truglo-universal-red-dot-sight-riser/
 https://zixutang1996-eng.github.io/the-optics-report/p/unity-tactical-fasttm-absolute-optic-riser/
 https://zixutang1996-eng.github.io/the-optics-report/p/unity-tactical-fast-absolute-riser-flat-dark-earth/
 https://zixutang1996-eng.github.io/the-optics-report/p/unity-tactical-fast-accessory-riser-black/
@@ -7784,6 +7655,8 @@ https://zixutang1996-eng.github.io/the-optics-report/p/primary-arms-slx-flip-to-
 https://zixutang1996-eng.github.io/the-optics-report/p/primary-arms-slx-flip-to-side-magnifier-mount-riser-1-93/
 https://zixutang1996-eng.github.io/the-optics-report/p/scalarworks-leap-06-optic-mount-aimpoint-3x-6x-magnifier-mount-1-57-height/
 https://zixutang1996-eng.github.io/the-optics-report/p/scalarworks-leap-16-optic-mount-eotech-magnifier-mount-1-93-height/
+https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-aimpoint-t-2-magnifier-flip-mount-39mm-picatinny-rdf-20153k/
+https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-aimpoint-t-2-magnifier-flip-mount-57mm-picatinny-rdf-20225k/
 https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-rdf-series-aimpoint-t2-t1-w-qd-magnifier-mount-57mm-2-25/
 https://zixutang1996-eng.github.io/the-optics-report/p/unity-tactical-fasttm-ftc-30mm-aimpoint-magnifier-mount/
 https://zixutang1996-eng.github.io/the-optics-report/p/unity-tactical-fasttm-ftc-omni-magnifier-mount/
@@ -7802,13 +7675,14 @@ https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-acro-p-2-c-2-alu
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-flip-up-lens-cover-for-acro-c-2-p-2-rear-transparent/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-flip-up-lens-cover-for-acro-p2-c2-front/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-flip-up-lens-cover-for-acro-p2-c2-rear/
-https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-lens-cover-flip-up-front-transparent-acro-c-2-p-2-200749/
+https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-lens-cover-flip-up-front-acro-p-2-c-2-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-lens-cover-flip-up-front-solid-black-acro-c-2-p-2-200747/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-lens-cover-flip-up-front-compm4-pro-aco-transparent/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-lens-cover-flip-up-front-compm5-h2-t2-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-lens-cover-flip-up-front-compm5-h2-t2-transparent/
-https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-lens-cover-flip-up-rear-solid-acro-c-2-p-2-200748/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-lens-cover-flip-up-rear-transparent-acro-c-2-p-2-200750/
+https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-lens-cover-flip-up-rear-solid-acro-c-2-p-2-200748/
+https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-lens-cover-flip-up-front-transparent-acro-c-2-p-2-200749/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-lens-cover-flip-up-rear-compm4-pro-aco-transparent/
 https://zixutang1996-eng.github.io/the-optics-report/p/aimpoint-lens-cover-flip-up-rear-compm5-h2-t2-transparent/
 https://zixutang1996-eng.github.io/the-optics-report/p/allen-double-cover-stretch-scope-cover-large/
@@ -7945,7 +7819,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/butler-creek-multiflex-fl
 https://zixutang1996-eng.github.io/the-optics-report/p/butler-creek-multiflex-flip-open-25-26-27-objective/
 https://zixutang1996-eng.github.io/the-optics-report/p/butler-creek-multiflex-flip-open-eyepiece-cover-10-11/
 https://zixutang1996-eng.github.io/the-optics-report/p/butler-creek-multiflex-flip-open-objective-lens-cover-13-15/
-https://zixutang1996-eng.github.io/the-optics-report/p/butler-creek-multiflex-flip-open-objective-lens-cover-17-19/
 https://zixutang1996-eng.github.io/the-optics-report/p/butler-creek-multiflex-flip-open-objective-lens-cover-30-31/
 https://zixutang1996-eng.github.io/the-optics-report/p/butler-creek-multiflex-flip-open-objective-lens-cover-33-34/
 https://zixutang1996-eng.github.io/the-optics-report/p/butler-creek-multiflex-flip-open-objective-lens-cover-39-40/
@@ -8138,6 +8011,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-defender-flip-cap-
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-defender-flip-cap-objective-56mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-defender-flip-cap-objective-lens-32mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-defender-flip-cap-objective-lens-24/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-defender-flip-cap-objective-lens-32-38-41mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-defender-flip-cap-objective-44-49-0-53-0mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-defender-flip-cap-objective-lens-44-49-53mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-defender-flip-cap-objective-lens-44mm/
@@ -8146,7 +8020,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-defender-flip-cap-
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-defender-flip-cap-objective-o-32/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-defender-flip-cap-rifle-scope-cover-eyepiece-rear/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-defender-flip-cap-riflescope-front-lens-cover-24mm/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-defender-flip-cap-objective-lens-32-38-41mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-defender-flip-caps-objective-lens-44/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-definder-flip-cap-objective-50-55-0-59-0mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-flip-cap-cover-size-3-30-35mm-discontinued/
@@ -8230,16 +8103,13 @@ https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-4x32-acog-tenebr
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-acog-3x30-tenebraex-killflash-anti-reflection-device/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-mro-tenebraex-anti-reflective-device/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-mro-tenebraex-killflash-anti-reflection-device/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-viper-44mm-sun-shade/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-3-44mm-sunshade-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-40mm-sunshade-matte-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/arken-dnt-optics-18650-battery-pack/
 https://zixutang1996-eng.github.io/the-optics-report/p/arken-dnt-optics-21700-battery-pack/
 https://zixutang1996-eng.github.io/the-optics-report/p/browning-2032-3-volt-lithium-batteries-4pk/
 https://zixutang1996-eng.github.io/the-optics-report/p/cr-2032-battery-for-vortex-crossfire-scopes/
-https://zixutang1996-eng.github.io/the-optics-report/p/energizer-cr1632-battery/
 https://zixutang1996-eng.github.io/the-optics-report/p/eotech-battery-contact-replacement-kit-511-512-551-552/
-https://zixutang1996-eng.github.io/the-optics-report/p/fenix-gl23r-rechargeable-light-comes-with-fenix-arb-l18-1100-rechargeable-batter/
 https://zixutang1996-eng.github.io/the-optics-report/p/general-starlight-company-mvp-240-battery-pack/
 https://zixutang1996-eng.github.io/the-optics-report/p/gg-g-quick-action-battery-latch-eotech-511/
 https://zixutang1996-eng.github.io/the-optics-report/p/sight-rite-chamber-cartridge-laser-boresighter-9mm-caliber-batteries/
@@ -8248,7 +8118,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/spypoint-lit-22-battery/
 https://zixutang1996-eng.github.io/the-optics-report/p/streamlight-cr123-3-volt-lithium-battery-85179-1/
 https://zixutang1996-eng.github.io/the-optics-report/p/streamlight-cr123-3v-lithium-battery-2ct/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-cr123a-battery/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-cr2-battery/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-cr2032-battery-holder/
 https://zixutang1996-eng.github.io/the-optics-report/p/area-419-fixed-scope-level/
 https://zixutang1996-eng.github.io/the-optics-report/p/area-419-send-it-gen-1-level-adapter/
@@ -8263,8 +8132,8 @@ https://zixutang1996-eng.github.io/the-optics-report/p/arken-ultra-light-scope-b
 https://zixutang1996-eng.github.io/the-optics-report/p/arken-ultra-light-scope-bubble-level-34mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-30mm-34mm-scope-level/
 https://zixutang1996-eng.github.io/the-optics-report/p/burris-scope-tube-bubble-level-fits-30mm-to-34mm-626006/
-https://zixutang1996-eng.github.io/the-optics-report/p/mdt-send-it-gen-2-electronic-level/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-send-it-gen2-electronic-level-direct-center-picatinny-mount/
+https://zixutang1996-eng.github.io/the-optics-report/p/mdt-send-it-gen-2-electronic-level/
 https://zixutang1996-eng.github.io/the-optics-report/p/mdt-send-it-level-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/real-avid-level-right-pro/
 https://zixutang1996-eng.github.io/the-optics-report/p/spuhr-7mm-green-level/
@@ -8287,7 +8156,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-bubble-level-34mm/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-bubble-level-for-35-mm-riflescope-tube/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-bubble-levels/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-bubblevel-1/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-bubblevel-lo-pro-34mm-riflescope-tube-level/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-canada-lo-pro-bubblevel-for-1-inch-riflescope-tube/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-lo-pro-1-bubblelevel/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-lo-pro-30mm-bubblelevel/
@@ -8313,7 +8181,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/warne-tactical-vapor-ligh
 https://zixutang1996-eng.github.io/the-optics-report/p/warne-universal-scope-level-anti-cant-scope-leveling-device-30mm-tube-compatible/
 https://zixutang1996-eng.github.io/the-optics-report/p/weaver-gunsmithing-level/
 https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-anti-cant-indicator-weaver/
-https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-anti-cant-indicator-hinged-matte-30mm-tube-diameter/
 https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-engineering-30mm-anti-cant-indicator/
 https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-engineering-anti-cant-indicator-1-inch/
 https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-engineering-level-level-level-crosshair-leveling-kit/
@@ -8326,7 +8193,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/leupold-lens-pen-lens-cle
 https://zixutang1996-eng.github.io/the-optics-report/p/leupold-scope-lens-cleaning-lenspen/
 https://zixutang1996-eng.github.io/the-optics-report/p/nightforce-optics-optical-cleaning-kit/
 https://zixutang1996-eng.github.io/the-optics-report/p/nocs-lens-cleaning-kit/
-https://zixutang1996-eng.github.io/the-optics-report/p/sme-lens-cleaning-pen-sme-lcp/
 https://zixutang1996-eng.github.io/the-optics-report/p/swarovski-kit-de-nettoyage-pour-optiques/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-cleaning-lens-pen/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-fog-free-lens-cleaning-field-kit/
@@ -8375,8 +8241,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-pro-torque-wrench/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-scope-mounting-torque-wrench-kit-ctw2/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-torque-wrench-mounting-kit-gen-ii/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-torque-wrench-kit-10-90-in-lbs-1-4in-bit/
-https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-scope-ring-alignment-and-lapping-kit-1-inch-tube/
-https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-scope-ring-alignment-and-lapping-kit-30mm-tube/
 https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-engineering-professional-green-laser-bore-sighter/
 https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-engineering-professional-red-laser-bore-sighter/
 https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-engineering-professional-scope-mounting-kit-combo/
@@ -8388,6 +8252,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-pro-scope-mountin
 https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-professional-laser-bore-sighter/
 https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-scope-crosshair-levelling-tool/
 https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-scope-mounting-kit-combo-1-30mm/
+https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-scope-ring-alignment-and-lapping-kit-1-inch-tube/
 https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-scope-ring-alignment-and-lapping-kit-34mm-tube/
 https://zixutang1996-eng.github.io/the-optics-report/p/wheeler-ultra-scope-mounting-kit/
 https://zixutang1996-eng.github.io/the-optics-report/p/alaska-guide-creations-agc-harness-extensions/
@@ -8411,13 +8276,9 @@ https://zixutang1996-eng.github.io/the-optics-report/p/athlon-midas-cf29-carbon-
 https://zixutang1996-eng.github.io/the-optics-report/p/athlon-midas-cf32-carbon-fiber-tripod-32mm-tube-44mm-ball/
 https://zixutang1996-eng.github.io/the-optics-report/p/athlon-midas-cf36-carbon-fiber-tripod-36mm-tube-55mm-ball/
 https://zixutang1996-eng.github.io/the-optics-report/p/athlon-midas-cf40-carbon-fiber-tripod-40mm-tube-55mm-ball/
-https://zixutang1996-eng.github.io/the-optics-report/p/browning-bino-chest-pack/
 https://zixutang1996-eng.github.io/the-optics-report/p/browning-bino-harness/
-https://zixutang1996-eng.github.io/the-optics-report/p/browning-bino-support-harness/
-https://zixutang1996-eng.github.io/the-optics-report/p/browning-binocular-harness-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-advanced-titanium-tripod-63-black/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-bahqradpt-quick-release-tripod-adapter/
-https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-bone-collector-binocular-harness/
 https://zixutang1996-eng.github.io/the-optics-report/p/bushnell-vault-modular-optics-protection-system-binocular-chest-pack-babinpct/
 https://zixutang1996-eng.github.io/the-optics-report/p/cadex-arca-tripod-adaptor/
 https://zixutang1996-eng.github.io/the-optics-report/p/eotech-replacement-hood-screw-kit/
@@ -8469,6 +8330,7 @@ https://zixutang1996-eng.github.io/the-optics-report/p/tasmanian-tiger-harness-m
 https://zixutang1996-eng.github.io/the-optics-report/p/telson-optics-carbon-fiber-tripod-ball-head-combo/
 https://zixutang1996-eng.github.io/the-optics-report/p/tricer-bino-to-tripod-adapter/
 https://zixutang1996-eng.github.io/the-optics-report/p/trijicon-quick-zoom-lever-for-accupoint-riflescopes/
+https://zixutang1996-eng.github.io/the-optics-report/p/vortex-44mm-throw-lever/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-bino-harness/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-bino-harness-strap/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-binocular-harness/
@@ -8493,7 +8355,6 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-glasspak-sp
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-glasspak-sport-binocular-harness-large/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-high-country-ii-tripod-2-way-pan-head/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-mountain-pass-aluminum-tripod-pan-head/
-https://zixutang1996-eng.github.io/the-optics-report/p/vortex-44mm-throw-lever/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-sport-tripod-binocular-adapter/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-optics-switchback-carbon-carbon-fiber-tripod-ball-head/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-switchview-throw-lever-5/
@@ -8534,7 +8395,9 @@ https://zixutang1996-eng.github.io/the-optics-report/p/vortex-tripod-moutain-pas
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-tripod-ridgeview-carbon-kit/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-tripod-summit-carbon-ii-kit/
 https://zixutang1996-eng.github.io/the-optics-report/p/vortex-uni-daptor-tripod-adaptor/
+https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-magnification-throw-lever/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-magnification-throw-lever-for-conquest-v6-rifle-scope-2/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-pro-series-tripod-kit-max-duty-l/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-pro-series-tripod-kit-max-duty-v/
+https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-pro-series-tripod-kit-universal/
 https://zixutang1996-eng.github.io/the-optics-report/p/zeiss-v6-throw-lever/
