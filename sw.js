@@ -1,7 +1,7 @@
-/* The Optics Report service worker. 76cd0c8b is replaced at build time. */
-var V='tor-76cd0c8b',SHELL=V+'-shell',RT=V+'-rt',RT_MAX=60;
+/* The Optics Report service worker. 64beac98 is replaced at build time. */
+var V='tor-64beac98',SHELL=V+'-shell',RT=V+'-rt',RT_MAX=60;
 var BASE=new URL('./',self.location).pathname;
-var PRE=['./','offline.html','manifest.webmanifest','assets/css/site.css?v=76cd0c8b','assets/js/i18n.js?v=76cd0c8b','assets/js/app.js?v=76cd0c8b',
+var PRE=['./','offline.html','manifest.webmanifest','assets/css/site.css?v=64beac98','assets/js/i18n.js?v=64beac98','assets/js/app.js?v=64beac98',
 'assets/fonts/barlow-latin-400.woff2','assets/fonts/barlow-semi-condensed-latin-600.woff2','assets/pwa/icon-192.png','assets/pwa/icon-512.png'];
 self.addEventListener('install',function(e){e.waitUntil(caches.open(SHELL).then(function(c){return Promise.all(PRE.map(function(u){return c.add(new Request(u,{cache:'reload'})).catch(function(){});}));}).then(function(){return self.skipWaiting();}));});
 self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf('tor-')===0&&k.indexOf(V+'-')!==0;}).map(function(k){return caches.delete(k);}));}).then(function(){return self.clients.claim();}));});
